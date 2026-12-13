@@ -1,0 +1,392 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:10:47,495 [    INFO] Validating 359 files
+2026-12-13 05:10:56,706 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:56,781 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:57,304 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:57,326 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:57,330 [    INFO] [1/359] sub-M3-3-male-2022-07-01/sub-M3-3-male-2022-07-01_ses-20220701_obj-gdsdh9_icephys.nwb: OK
+2026-12-13 05:10:57,348 [    INFO] [2/359] sub-M3-3-male-2022-07-01/sub-M3-3-male-2022-07-01_ses-20220701_obj-xry405_icephys.nwb: OK
+2026-12-13 05:10:57,402 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:57,950 [    INFO] [3/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-f2ayok_icephys.nwb: OK
+2026-12-13 05:10:58,017 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:58,028 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:58,142 [    INFO] [4/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-ckkjba_icephys.nwb: OK
+2026-12-13 05:10:58,217 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:10:58,297 [    INFO] [5/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-euj2fr_icephys.nwb: OK
+2026-12-13 05:10:58,738 [    INFO] [6/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-7qakf1_icephys.nwb: OK
+2026-12-13 05:10:58,776 [    INFO] [7/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-v1v2ml_icephys.nwb: OK
+2026-12-13 05:10:58,972 [    INFO] [8/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-1yxdwog_icephys.nwb: OK
+2026-12-13 05:10:59,880 [    INFO] [9/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-1u1g552_icephys.nwb: OK
+2026-12-13 05:11:00,094 [    INFO] [10/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-nfqizq_icephys.nwb: OK
+2026-12-13 05:11:00,229 [    INFO] [11/359] sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-1icnpop_icephys.nwb: OK
+2026-12-13 05:11:00,506 [    INFO] [12/359] sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-4pwns7_icephys.nwb: OK
+2026-12-13 05:11:00,934 [    INFO] [13/359] sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-1uslifc_icephys.nwb: OK
+2026-12-13 05:11:00,937 [    INFO] [14/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-1cw7zbj_icephys.nwb: OK
+2026-12-13 05:11:01,263 [    INFO] [15/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-10zc1a3_icephys.nwb: OK
+2026-12-13 05:11:01,487 [    INFO] [16/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-hirjcn_icephys.nwb: OK
+2026-12-13 05:11:02,092 [    INFO] [17/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-wyqgm2_icephys.nwb: OK
+2026-12-13 05:11:02,419 [    INFO] [18/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-13c840p_icephys.nwb: OK
+2026-12-13 05:11:02,771 [    INFO] [19/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-1i1wwhm_icephys.nwb: OK
+2026-12-13 05:11:03,342 [    INFO] [20/359] sub-Cohort16-M3-2/sub-Cohort16-M3-2_ses-20230323T115440_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:03,667 [    INFO] [21/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-vvtg5h_icephys.nwb: OK
+2026-12-13 05:11:03,767 [    INFO] [22/359] sub-Cohort16-M3-1/sub-Cohort16-M3-1_ses-20230324T130302_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:03,839 [    INFO] [23/359] sub-Cohort16-M1-4/sub-Cohort16-M1-4_ses-20230324T165942_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:04,080 [    INFO] [24/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1w3y4fk_icephys.nwb: OK
+2026-12-13 05:11:04,660 [    INFO] [25/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-cw74ko_icephys.nwb: OK
+2026-12-13 05:11:04,793 [    INFO] [26/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1fytvy7_icephys.nwb: OK
+2026-12-13 05:11:05,047 [    INFO] [27/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1xkqqez_icephys.nwb: OK
+2026-12-13 05:11:05,729 [    INFO] [28/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-kyd3vy_icephys.nwb: OK
+2026-12-13 05:11:05,976 [    INFO] [29/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-hz3hto_icephys.nwb: OK
+2026-12-13 05:11:06,341 [    INFO] [30/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-q91zz7_icephys.nwb: OK
+2026-12-13 05:11:06,435 [    INFO] [31/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-vk8xca_icephys.nwb: OK
+2026-12-13 05:11:06,927 [    INFO] [32/359] sub-M2-2-female-2024-08-21/sub-M2-2-female-2024-08-21_ses-20240821_obj-1craycm_icephys.nwb: OK
+2026-12-13 05:11:06,949 [    INFO] [33/359] sub-M2-2-female-2024-08-21/sub-M2-2-female-2024-08-21_ses-20240821_obj-1o0zf0j_icephys.nwb: OK
+2026-12-13 05:11:07,456 [    INFO] [34/359] sub-M2-1/sub-M2-1_ses-20221031T154410_image+ophys.nwb: 2 issues
+2026-12-13 05:11:07,581 [    INFO] [35/359] sub-M2-1/sub-M2-1_ses-20221101T143524_image+ophys.nwb: 2 issues
+2026-12-13 05:11:08,403 [    INFO] [36/359] sub-M2-1/sub-M2-1_ses-20221017T160838_image+ophys.nwb: 2 issues
+2026-12-13 05:11:08,665 [    INFO] [37/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-18c5jcy_icephys.nwb: OK
+2026-12-13 05:11:08,697 [    INFO] [38/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-139lceb_icephys.nwb: OK
+2026-12-13 05:11:08,749 [    INFO] [39/359] sub-M2-1/sub-M2-1_ses-20221018T163223_image+ophys.nwb: 2 issues
+2026-12-13 05:11:09,503 [    INFO] [40/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-f5ldik_icephys.nwb: OK
+2026-12-13 05:11:09,512 [    INFO] [41/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-wv0cvv_icephys.nwb: OK
+2026-12-13 05:11:09,830 [    INFO] [42/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-1uk63ew_icephys.nwb: OK
+2026-12-13 05:11:09,875 [    INFO] [43/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-qj28gp_icephys.nwb: OK
+2026-12-13 05:11:11,126 [    INFO] [44/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230218T135642_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:11,414 [    INFO] [45/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221221T130724_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:11,593 [    INFO] [46/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221227T143457_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:11,904 [    INFO] [47/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230216T145823_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:12,083 [    INFO] [48/359] sub-Cohort9-M5-2/sub-Cohort9-M5-2_ses-20220123T150746_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:12,451 [    INFO] [49/359] sub-Cohort16-M1-2/sub-Cohort16-M1-2_ses-20230323T115428_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:12,560 [    INFO] [50/359] sub-M3-1-male-2024-07-19/sub-M3-1-male-2024-07-19_ses-20240719_obj-sb853d_icephys.nwb: OK
+2026-12-13 05:11:12,641 [    INFO] [51/359] sub-M3-1-male-2024-07-19/sub-M3-1-male-2024-07-19_ses-20240719_obj-flyizt_icephys.nwb: OK
+2026-12-13 05:11:13,695 [    INFO] [52/359] sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1ag6ahq_icephys.nwb: OK
+2026-12-13 05:11:13,953 [    INFO] [53/359] sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1bzl5ss_icephys.nwb: OK
+2026-12-13 05:11:13,981 [    INFO] [54/359] sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1ssb8kr_icephys.nwb: OK
+2026-12-13 05:11:14,468 [    INFO] [55/359] sub-M2-3/sub-M2-3_ses-20221031T162657_image+ophys.nwb: 2 issues
+2026-12-13 05:11:14,864 [    INFO] [56/359] sub-M2-3/sub-M2-3_ses-20221017T165153_image+ophys.nwb: 2 issues
+2026-12-13 05:11:15,355 [    INFO] [57/359] sub-M2-3/sub-M2-3_ses-20221018T173220_image+ophys.nwb: 2 issues
+2026-12-13 05:11:15,538 [    INFO] [58/359] sub-M2-3/sub-M2-3_ses-20221101T152142_image+ophys.nwb: 2 issues
+2026-12-13 05:11:15,612 [    INFO] [59/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20230216T144639_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:16,669 [    INFO] [60/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221221T130732_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:16,769 [    INFO] [61/359] sub-Cohort10-M5-1/sub-Cohort10-M5-1_ses-20220828T130518_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:16,926 [    INFO] [62/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221227T143037_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:17,456 [    INFO] [63/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221227T131007_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:17,484 [    INFO] [64/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230216T133524_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:18,009 [    INFO] [65/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230218T122550_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:18,768 [    INFO] [66/359] sub-Cohort10-M5-2/sub-Cohort10-M5-2_ses-20220828T145707_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:18,813 [    INFO] [67/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221221T115128_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:19,426 [    INFO] [68/359] sub-M2-2/sub-M2-2_ses-20221017T163052_image+ophys.nwb: 2 issues
+2026-12-13 05:11:19,617 [    INFO] [69/359] sub-M2-2/sub-M2-2_ses-20221101T145942_image+ophys.nwb: 2 issues
+2026-12-13 05:11:19,789 [    INFO] [70/359] sub-M2-2/sub-M2-2_ses-20221018T171236_image+ophys.nwb: 2 issues
+2026-12-13 05:11:20,075 [    INFO] [71/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-qe54nr_icephys.nwb: OK
+2026-12-13 05:11:20,388 [    INFO] [72/359] sub-M2-2/sub-M2-2_ses-20221031T160908_image+ophys.nwb: 2 issues
+2026-12-13 05:11:20,421 [    INFO] [73/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-1nmddve_icephys.nwb: OK
+2026-12-13 05:11:21,087 [    INFO] [74/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-12u3v1d_icephys.nwb: OK
+2026-12-13 05:11:21,434 [    INFO] [75/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-11ymxr3_icephys.nwb: OK
+2026-12-13 05:11:21,818 [    INFO] [76/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-1wy67th_icephys.nwb: OK
+2026-12-13 05:11:21,904 [    INFO] [77/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-btlgng_icephys.nwb: OK
+2026-12-13 05:11:22,363 [    INFO] [78/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-p2l04t_icephys.nwb: OK
+2026-12-13 05:11:22,443 [    INFO] [79/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-ba9p89_icephys.nwb: OK
+2026-12-13 05:11:23,300 [    INFO] [80/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230119T151326_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:23,325 [    INFO] [81/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230126T145428_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:23,962 [    INFO] [82/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221221T142319_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:24,677 [    INFO] [83/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221227T155926_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:24,857 [    INFO] [84/359] sub-Cohort9-M5-1/sub-Cohort9-M5-1_ses-20220123T135022_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:24,903 [    INFO] [85/359] sub-Cohort16-M2-1/sub-Cohort16-M2-1_ses-20230323T100316_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:25,038 [    INFO] [86/359] sub-Cohort10-M2-2/sub-Cohort10-M2-2_ses-20220828T114704_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:25,154 [    INFO] [87/359] sub-M2-1-female-2024-08-20/sub-M2-1-female-2024-08-20_ses-20240820_icephys.nwb: OK
+2026-12-13 05:11:26,404 [    INFO] [88/359] sub-M1-3/sub-M1-3_ses-20221031T152334_image+ophys.nwb: 2 issues
+2026-12-13 05:11:26,731 [    INFO] [89/359] sub-M1-3/sub-M1-3_ses-20221017T154816_image+ophys.nwb: 2 issues
+2026-12-13 05:11:26,856 [    INFO] [90/359] sub-M1-3/sub-M1-3_ses-20221101T141533_image+ophys.nwb: 2 issues
+2026-12-13 05:11:27,209 [    INFO] [91/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-kygnx7_icephys.nwb: OK
+2026-12-13 05:11:27,219 [    INFO] [92/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-1m7ktvs_icephys.nwb: OK
+2026-12-13 05:11:27,409 [    INFO] [93/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-iql0r9_icephys.nwb: OK
+2026-12-13 05:11:27,593 [    INFO] [94/359] sub-M1-3/sub-M1-3_ses-20221018T175241_image+ophys.nwb: 2 issues
+2026-12-13 05:11:27,623 [    INFO] [95/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-elip3y_icephys.nwb: OK
+2026-12-13 05:11:29,321 [    INFO] [96/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-jl2mcr_icephys.nwb: OK
+2026-12-13 05:11:29,382 [    INFO] [97/359] sub-Cohort16-M2-4/sub-Cohort16-M2-4_ses-20230324T165949_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:29,426 [    INFO] [98/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1b6fx6p_icephys.nwb: OK
+2026-12-13 05:11:29,461 [    INFO] [99/359] sub-Cohort16-M2-2/sub-Cohort16-M2-2_ses-20230323T115435_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:29,987 [    INFO] [100/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1wdr3le_icephys.nwb: OK
+2026-12-13 05:11:30,109 [    INFO] [101/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1wywocy_icephys.nwb: OK
+2026-12-13 05:11:30,121 [    INFO] [102/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-i4h7n_icephys.nwb: OK
+2026-12-13 05:11:30,280 [    INFO] [103/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1t8gsh5_icephys.nwb: OK
+2026-12-13 05:11:31,646 [    INFO] [104/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-temp1i_icephys.nwb: OK
+2026-12-13 05:11:31,656 [    INFO] [105/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-jt44fz_icephys.nwb: OK
+2026-12-13 05:11:31,942 [    INFO] [106/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-a05sdi_icephys.nwb: OK
+2026-12-13 05:11:32,039 [    INFO] [107/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-lisg9z_icephys.nwb: OK
+2026-12-13 05:11:32,321 [    INFO] [108/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-uc7k1h_icephys.nwb: OK
+2026-12-13 05:11:32,795 [    INFO] [109/359] sub-M4-2-female-2024-09-06/sub-M4-2-female-2024-09-06_ses-20240906_icephys.nwb: OK
+2026-12-13 05:11:32,914 [    INFO] [110/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-2i15og_icephys.nwb: OK
+2026-12-13 05:11:33,310 [    INFO] [111/359] sub-M1-1-female-2024-08-22/sub-M1-1-female-2024-08-22_ses-20240822_icephys.nwb: OK
+2026-12-13 05:11:34,079 [    INFO] [112/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-vf25wa_icephys.nwb: OK
+2026-12-13 05:11:34,132 [    INFO] [113/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-vr14db_icephys.nwb: OK
+2026-12-13 05:11:34,448 [    INFO] [114/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-i7lmtf_icephys.nwb: OK
+2026-12-13 05:11:34,670 [    INFO] [115/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-39a1ov_icephys.nwb: OK
+2026-12-13 05:11:34,921 [    INFO] [116/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-or813q_icephys.nwb: OK
+2026-12-13 05:11:35,169 [    INFO] [117/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-1tmpbt4_icephys.nwb: OK
+2026-12-13 05:11:35,510 [    INFO] [118/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-1kjuuu5_icephys.nwb: OK
+2026-12-13 05:11:35,970 [    INFO] [119/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-ctawn0_icephys.nwb: OK
+2026-12-13 05:11:36,946 [    INFO] [120/359] sub-Cohort9-M4-2/sub-Cohort9-M4-2_ses-20220123T111628_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:37,002 [    INFO] [121/359] sub-Cohort9-M5-3/sub-Cohort9-M5-3_ses-20220123T163320_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:37,139 [    INFO] [122/359] sub-Cohort9-M4-1/sub-Cohort9-M4-1_ses-20220123T100123_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:37,280 [    INFO] [123/359] sub-Cohort16-M3-4/sub-Cohort16-M3-4_ses-20230323T150219_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:37,817 [    INFO] [124/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221227T120154_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:38,186 [    INFO] [125/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221221T103459_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:38,413 [    INFO] [126/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230218T103905_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:38,592 [    INFO] [127/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230216T121116_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:39,627 [    INFO] [128/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-gb082h_icephys.nwb: OK
+2026-12-13 05:11:39,692 [    INFO] [129/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-n662au_icephys.nwb: OK
+2026-12-13 05:11:39,709 [    INFO] [130/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-17o5exk_icephys.nwb: OK
+2026-12-13 05:11:39,786 [    INFO] [131/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-59tkfh_icephys.nwb: OK
+2026-12-13 05:11:40,199 [    INFO] [132/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-ajusfn_icephys.nwb: OK
+2026-12-13 05:11:40,848 [    INFO] [133/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-3xnzbz_icephys.nwb: OK
+2026-12-13 05:11:40,870 [    INFO] [134/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-n0wd8f_icephys.nwb: OK
+2026-12-13 05:11:41,035 [    INFO] [135/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-5fvzsa_icephys.nwb: OK
+2026-12-13 05:11:42,007 [    INFO] [136/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-1dcbuso_icephys.nwb: OK
+2026-12-13 05:11:42,093 [    INFO] [137/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-z0odku_icephys.nwb: OK
+2026-12-13 05:11:42,352 [    INFO] [138/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-13brkl1_icephys.nwb: OK
+2026-12-13 05:11:42,365 [    INFO] [139/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-cko14d_icephys.nwb: OK
+2026-12-13 05:11:42,886 [    INFO] [140/359] sub-2631-I8-3-female-2025-03-27/sub-2631-I8-3-female-2025-03-27_ses-20250327_icephys.nwb: OK
+2026-12-13 05:11:43,128 [    INFO] [141/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-efwfde_icephys.nwb: OK
+2026-12-13 05:11:43,293 [    INFO] [142/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-sfuhv1_icephys.nwb: OK
+2026-12-13 05:11:43,624 [    INFO] [143/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-10w6td4_icephys.nwb: OK
+2026-12-13 05:11:44,244 [    INFO] [144/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-c5s4er_icephys.nwb: OK
+2026-12-13 05:11:44,544 [    INFO] [145/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1dv4b9o_icephys.nwb: OK
+2026-12-13 05:11:44,872 [    INFO] [146/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1vpkekc_icephys.nwb: OK
+2026-12-13 05:11:45,110 [    INFO] [147/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1j2jfgq_icephys.nwb: OK
+2026-12-13 05:11:45,137 [    INFO] [148/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1eanbar_icephys.nwb: OK
+2026-12-13 05:11:45,546 [    INFO] [149/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-tb2pxv_icephys.nwb: OK
+2026-12-13 05:11:45,896 [    INFO] [150/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1l7p9mf_icephys.nwb: OK
+2026-12-13 05:11:46,106 [    INFO] [151/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-73zk1w_icephys.nwb: OK
+2026-12-13 05:11:46,693 [    INFO] [152/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-h7w9iq_icephys.nwb: OK
+2026-12-13 05:11:46,804 [    INFO] [153/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1kr17n3_icephys.nwb: OK
+2026-12-13 05:11:47,174 [    INFO] [154/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-d5ifrq_icephys.nwb: OK
+2026-12-13 05:11:47,264 [    INFO] [155/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1w3t1ps_icephys.nwb: OK
+2026-12-13 05:11:47,717 [    INFO] [156/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1iylgr6_icephys.nwb: OK
+2026-12-13 05:11:48,026 [    INFO] [157/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1ehb7uf_icephys.nwb: OK
+2026-12-13 05:11:48,570 [    INFO] [158/359] sub-Cohort9-M4-3/sub-Cohort9-M4-3_ses-20220123T124108_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:11:48,957 [    INFO] [159/359] sub-M1-1/sub-M1-1_ses-20221018T154838_image+ophys.nwb: 2 issues
+2026-12-13 05:11:49,207 [    INFO] [160/359] sub-M1-1/sub-M1-1_ses-20221017T145811_image+ophys.nwb: 2 issues
+2026-12-13 05:11:49,466 [    INFO] [161/359] sub-M1-1/sub-M1-1_ses-20221031T143519_image+ophys.nwb: 2 issues
+2026-12-13 05:11:49,506 [    INFO] [162/359] sub-M1-1/sub-M1-1_ses-20221101T133149_image+ophys.nwb: 2 issues
+2026-12-13 05:11:49,859 [    INFO] [163/359] sub-M1-2/sub-M1-2_ses-20221101T135545_image+ophys.nwb: 2 issues
+2026-12-13 05:11:50,394 [    INFO] [164/359] sub-M1-2/sub-M1-2_ses-20221031T135545_image+ophys.nwb: 2 issues
+2026-12-13 05:11:50,622 [    INFO] [165/359] sub-M1-2/sub-M1-2_ses-20221018T161117_image+ophys.nwb: 2 issues
+2026-12-13 05:11:51,301 [    INFO] [166/359] sub-M1-2/sub-M1-2_ses-20221017T152528_image+ophys.nwb: 2 issues
+2026-12-13 05:11:51,582 [    INFO] [167/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230216T134752_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:51,692 [    INFO] [168/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221227T131038_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:52,005 [    INFO] [169/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221221T115115_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:52,193 [    INFO] [170/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-1qayspg_icephys.nwb: OK
+2026-12-13 05:11:52,211 [    INFO] [171/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230218T124133_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:11:52,474 [    INFO] [172/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-bk7wp9_icephys.nwb: OK
+2026-12-13 05:11:52,810 [    INFO] [173/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-ezf3r4_icephys.nwb: OK
+2026-12-13 05:11:53,570 [    INFO] [174/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-g0nina_icephys.nwb: OK
+2026-12-13 05:11:53,820 [    INFO] [175/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-goqrt1_icephys.nwb: OK
+2026-12-13 05:11:54,166 [    INFO] [176/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-1nhdlgl_icephys.nwb: OK
+2026-12-13 05:11:54,284 [    INFO] [177/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-dgmjic_icephys.nwb: OK
+2026-12-13 05:11:54,416 [    INFO] [178/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-fun5dq_icephys.nwb: OK
+2026-12-13 05:11:54,530 [    INFO] [179/359] sub-M4-3-female-2024-09-05/sub-M4-3-female-2024-09-05_ses-20240905_obj-mhz14d_icephys.nwb: OK
+2026-12-13 05:11:54,892 [    INFO] [180/359] sub-M4-3-female-2024-09-05/sub-M4-3-female-2024-09-05_ses-20240905_obj-1niteox_icephys.nwb: OK
+2026-12-13 05:11:55,146 [    INFO] [181/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-1i4rww0_icephys.nwb: OK
+2026-12-13 05:11:55,913 [    INFO] [182/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-c9968w_icephys.nwb: OK
+2026-12-13 05:11:55,964 [    INFO] [183/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-11vimlr_icephys.nwb: OK
+2026-12-13 05:11:56,300 [    INFO] [184/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-57vt3m_icephys.nwb: OK
+2026-12-13 05:11:56,661 [    INFO] [185/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-egabti_icephys.nwb: OK
+2026-12-13 05:11:56,905 [    INFO] [186/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1ngmnzz_icephys.nwb: OK
+2026-12-13 05:11:57,093 [    INFO] [187/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-v65w0i_icephys.nwb: OK
+2026-12-13 05:11:57,176 [    INFO] [188/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-tyl79e_icephys.nwb: OK
+2026-12-13 05:11:57,428 [    INFO] [189/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-79jqri_icephys.nwb: OK
+2026-12-13 05:11:58,281 [    INFO] [190/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1ooksgq_icephys.nwb: OK
+2026-12-13 05:11:58,610 [    INFO] [191/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-uf8hz2_icephys.nwb: OK
+2026-12-13 05:11:58,795 [    INFO] [192/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1s0vr74_icephys.nwb: OK
+2026-12-13 05:11:59,013 [    INFO] [193/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1rpaeng_icephys.nwb: OK
+2026-12-13 05:11:59,410 [    INFO] [194/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-k5783i_icephys.nwb: OK
+2026-12-13 05:11:59,756 [    INFO] [195/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-4nocfc_icephys.nwb: OK
+2026-12-13 05:11:59,907 [    INFO] [196/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1kztb0r_icephys.nwb: OK
+2026-12-13 05:12:00,242 [    INFO] [197/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-crat3i_icephys.nwb: OK
+2026-12-13 05:12:00,656 [    INFO] [198/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-gyxcqe_icephys.nwb: OK
+2026-12-13 05:12:00,870 [    INFO] [199/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-170w155_icephys.nwb: OK
+2026-12-13 05:12:01,171 [    INFO] [200/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-hf9nov_icephys.nwb: OK
+2026-12-13 05:12:01,681 [    INFO] [201/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-4iv8r0_icephys.nwb: OK
+2026-12-13 05:12:01,944 [    INFO] [202/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-1nl0ksa_icephys.nwb: OK
+2026-12-13 05:12:02,081 [    INFO] [203/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-11i5ulc_icephys.nwb: OK
+2026-12-13 05:12:02,146 [    INFO] [204/359] sub-M2-3-male-2022-07-30/sub-M2-3-male-2022-07-30_ses-20220730_icephys.nwb: OK
+2026-12-13 05:12:03,006 [    INFO] [205/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221227T155919_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:03,341 [    INFO] [206/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221221T142324_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:03,521 [    INFO] [207/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230130T135457_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:04,022 [    INFO] [208/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230126T144321_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:04,258 [    INFO] [209/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-sk3x9d_icephys.nwb: OK
+2026-12-13 05:12:04,554 [    INFO] [210/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-1y84wnt_icephys.nwb: OK
+2026-12-13 05:12:04,577 [    INFO] [211/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-nb0lo8_icephys.nwb: OK
+2026-12-13 05:12:04,601 [    INFO] [212/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-yuwp7z_icephys.nwb: OK
+2026-12-13 05:12:05,160 [    INFO] [213/359] sub-2631-K8-3-female-2025-04-03/sub-2631-K8-3-female-2025-04-03_ses-20250403_icephys.nwb: OK
+2026-12-13 05:12:05,703 [    INFO] [214/359] sub-Cohort16-M2-3/sub-Cohort16-M2-3_ses-20230324T153322_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:12:06,117 [    INFO] [215/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1rl5hgi_icephys.nwb: OK
+2026-12-13 05:12:06,203 [    INFO] [216/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1udovxf_icephys.nwb: OK
+2026-12-13 05:12:06,446 [    INFO] [217/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1kq00p8_icephys.nwb: OK
+2026-12-13 05:12:06,639 [    INFO] [218/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-3ej3pt_icephys.nwb: OK
+2026-12-13 05:12:06,733 [    INFO] [219/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1551yrl_icephys.nwb: OK
+2026-12-13 05:12:07,105 [    INFO] [220/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-m8fi4n_icephys.nwb: OK
+2026-12-13 05:12:07,609 [    INFO] [221/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-5tutrn_icephys.nwb: OK
+2026-12-13 05:12:07,962 [    INFO] [222/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1plzb3q_icephys.nwb: OK
+2026-12-13 05:12:08,243 [    INFO] [223/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1p87hnh_icephys.nwb: OK
+2026-12-13 05:12:08,627 [    INFO] [224/359] sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-utpwue_icephys.nwb: OK
+2026-12-13 05:12:08,777 [    INFO] [225/359] sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-1b7s988_icephys.nwb: OK
+2026-12-13 05:12:09,034 [    INFO] [226/359] sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-19s2r47_icephys.nwb: OK
+2026-12-13 05:12:09,381 [    INFO] [227/359] sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-2jf70d_icephys.nwb: OK
+2026-12-13 05:12:09,720 [    INFO] [228/359] sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-cbbfjt_icephys.nwb: OK
+2026-12-13 05:12:10,018 [    INFO] [229/359] sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-15eign7_icephys.nwb: OK
+2026-12-13 05:12:10,316 [    INFO] [230/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-19iwe0j_icephys.nwb: OK
+2026-12-13 05:12:10,516 [    INFO] [231/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-1fr61jg_icephys.nwb: OK
+2026-12-13 05:12:10,873 [    INFO] [232/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-drgikk_icephys.nwb: OK
+2026-12-13 05:12:11,575 [    INFO] [233/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-ejnk4e_icephys.nwb: OK
+2026-12-13 05:12:11,577 [    INFO] [234/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-1sjo4y5_icephys.nwb: OK
+2026-12-13 05:12:11,796 [    INFO] [235/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-hv1eyw_icephys.nwb: OK
+2026-12-13 05:12:12,031 [    INFO] [236/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-edlgdc_icephys.nwb: OK
+2026-12-13 05:12:12,553 [    INFO] [237/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-17bj2ne_icephys.nwb: OK
+2026-12-13 05:12:12,755 [    INFO] [238/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-11i5jek_icephys.nwb: OK
+2026-12-13 05:12:13,084 [    INFO] [239/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-6w0mex_icephys.nwb: OK
+2026-12-13 05:12:13,286 [    INFO] [240/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-95oj92_icephys.nwb: OK
+2026-12-13 05:12:14,309 [    INFO] [241/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20221221T103450_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:14,369 [    INFO] [242/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230218T112540_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:14,486 [    INFO] [243/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230216T124108_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:14,589 [    INFO] [244/359] sub-M4-1-female-2024-09-06/sub-M4-1-female-2024-09-06_ses-20240906_icephys.nwb: OK
+2026-12-13 05:12:14,881 [    INFO] [245/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-f6en48_icephys.nwb: OK
+2026-12-13 05:12:15,122 [    INFO] [246/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-10csnky_icephys.nwb: OK
+2026-12-13 05:12:15,556 [    INFO] [247/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-2oy573_icephys.nwb: OK
+2026-12-13 05:12:15,776 [    INFO] [248/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-d3jwsu_icephys.nwb: OK
+2026-12-13 05:12:16,922 [    INFO] [249/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-gqn7ab_icephys.nwb: OK
+2026-12-13 05:12:17,008 [    INFO] [250/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1wdiogb_icephys.nwb: OK
+2026-12-13 05:12:17,267 [    INFO] [251/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1xak4yo_icephys.nwb: OK
+2026-12-13 05:12:17,372 [    INFO] [252/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1lun069_icephys.nwb: OK
+2026-12-13 05:12:17,541 [    INFO] [253/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1q4jdx_icephys.nwb: OK
+2026-12-13 05:12:17,577 [    INFO] [254/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-n645p0_icephys.nwb: OK
+2026-12-13 05:12:17,711 [    INFO] [255/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1gz1bom_icephys.nwb: OK
+2026-12-13 05:12:17,931 [    INFO] [256/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-evvry0_icephys.nwb: OK
+2026-12-13 05:12:18,828 [    INFO] [257/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-q7k3hi_icephys.nwb: OK
+2026-12-13 05:12:19,282 [    INFO] [258/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1g005yz_icephys.nwb: OK
+2026-12-13 05:12:19,791 [    INFO] [259/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-1dzsag5_icephys.nwb: OK
+2026-12-13 05:12:19,942 [    INFO] [260/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-7m2smv_icephys.nwb: OK
+2026-12-13 05:12:20,249 [    INFO] [261/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-ndk4af_icephys.nwb: OK
+2026-12-13 05:12:20,390 [    INFO] [262/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-ghcq2f_icephys.nwb: OK
+2026-12-13 05:12:20,488 [    INFO] [263/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-10kq7a0_icephys.nwb: OK
+2026-12-13 05:12:20,589 [    INFO] [264/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-sc93ao_icephys.nwb: OK
+2026-12-13 05:12:21,043 [    INFO] [265/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-1stigz6_icephys.nwb: OK
+2026-12-13 05:12:21,663 [    INFO] [266/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-126tk4y_icephys.nwb: OK
+2026-12-13 05:12:22,012 [    INFO] [267/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-1xjto42_icephys.nwb: OK
+2026-12-13 05:12:22,548 [    INFO] [268/359] sub-Cohort16-M1-3/sub-Cohort16-M1-3_ses-20230324T153316_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:12:22,675 [    INFO] [269/359] sub-2631-J8-3-female-2025-04-01/sub-2631-J8-3-female-2025-04-01_ses-20250401_obj-p4b0wy_icephys.nwb: OK
+2026-12-13 05:12:22,856 [    INFO] [270/359] sub-Cohort10-M2-1/sub-Cohort10-M2-1_ses-20220828T101222_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:12:22,863 [    INFO] [271/359] sub-2631-J8-3-female-2025-04-01/sub-2631-J8-3-female-2025-04-01_ses-20250401_obj-2zckvj_icephys.nwb: OK
+2026-12-13 05:12:23,275 [    INFO] [272/359] sub-M2-3-female-2024-08-21/sub-M2-3-female-2024-08-21_ses-20240821_obj-127u0uq_icephys.nwb: OK
+2026-12-13 05:12:23,420 [    INFO] [273/359] sub-M2-3-female-2024-08-21/sub-M2-3-female-2024-08-21_ses-20240821_obj-xethm9_icephys.nwb: OK
+2026-12-13 05:12:23,915 [    INFO] [274/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1aebv7z_icephys.nwb: OK
+2026-12-13 05:12:24,001 [    INFO] [275/359] sub-Cohort16-M3-2/sub-Cohort16-M3-2_ses-20230323T115440_behavior+image+ophys/2ebd16fd-4a0c-496c-9bae-e3fbb05c8e4a_external_file_0.mp4: OK
+2026-12-13 05:12:24,289 [    INFO] [276/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1t6te5b_icephys.nwb: OK
+2026-12-13 05:12:24,435 [    INFO] [277/359] sub-Cohort16-M1-4/sub-Cohort16-M1-4_ses-20230324T165942_behavior+image+ophys/a64bc76d-b228-4e78-afbe-1697a69afb91_external_file_0.mp4: OK
+2026-12-13 05:12:24,784 [    INFO] [278/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-g79nw4_icephys.nwb: OK
+2026-12-13 05:12:24,843 [    INFO] [279/359] sub-Cohort16-M3-1/sub-Cohort16-M3-1_ses-20230324T130302_behavior+image+ophys/eee7c8cd-bfe0-49a5-85a9-88776965648b_external_file_0.mp4: OK
+2026-12-13 05:12:24,942 [    INFO] [280/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1yxzwjl_icephys.nwb: OK
+2026-12-13 05:12:25,008 [    INFO] [281/359] sub-M2-1/sub-M2-1_ses-20221031T154410_image+ophys/5c9221f1-2476-4bd0-bae9-0a85111321d1_external_file_0.mp4: OK
+2026-12-13 05:12:25,022 [    INFO] [282/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-12dcvol_icephys.nwb: OK
+2026-12-13 05:12:25,094 [    INFO] [283/359] sub-M2-1/sub-M2-1_ses-20221017T160838_image+ophys/94137f1d-1f7b-4ab6-b330-b27f59bbd1cb_external_file_0.mp4: OK
+2026-12-13 05:12:25,120 [    INFO] [284/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1xeql1q_icephys.nwb: OK
+2026-12-13 05:12:25,192 [    INFO] [285/359] sub-M2-1/sub-M2-1_ses-20221101T143524_image+ophys/aa624575-1303-4752-8006-85c1f16c4153_external_file_0.mp4: OK
+2026-12-13 05:12:25,986 [    INFO] [286/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221227T170608_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:26,046 [    INFO] [287/359] sub-M2-1/sub-M2-1_ses-20221018T163223_image+ophys/d9d70871-9516-40d1-90cb-43b6f252d0ed_external_file_0.mp4: OK
+2026-12-13 05:12:26,096 [    INFO] [288/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221221T153631_behavior+image+ophys.nwb: 2 issues
+2026-12-13 05:12:26,129 [    INFO] [289/359] sub-Cohort16-M3-3/sub-Cohort16-M3-3_ses-20230323T132902_behavior+image+ophys.nwb: 1 issue
+2026-12-13 05:12:26,155 [    INFO] [290/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221221T130724_behavior+image+ophys/309fcac2-9e32-45d6-a9a4-8fbddd8d1142_external_file_0.mp4: OK
+2026-12-13 05:12:26,219 [    INFO] [291/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221227T143457_behavior+image+ophys/4f3fec8a-8dc7-420a-a11b-dd5bac9c9ad7_external_file_0.mp4: OK
+2026-12-13 05:12:26,280 [    INFO] [292/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230216T145823_behavior+image+ophys/ce333942-91e8-4db7-89be-024e4b0cc96f_external_file_0.mp4: OK
+2026-12-13 05:12:26,339 [    INFO] [293/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230218T135642_behavior+image+ophys/7073845e-b692-4d61-9aaf-8a347079e8ea_external_file_0.mp4: OK
+2026-12-13 05:12:26,398 [    INFO] [294/359] sub-Cohort9-M5-2/sub-Cohort9-M5-2_ses-20220123T150746_behavior+image+ophys/ab3cf573-4200-4a84-bfb3-9945d4233778_external_file_0.mp4: OK
+2026-12-13 05:12:26,457 [    INFO] [295/359] sub-Cohort16-M1-2/sub-Cohort16-M1-2_ses-20230323T115428_behavior+image+ophys/bce29ce6-fd3b-48e5-8fa8-72e1c4889c9c_external_file_0.mp4: OK
+2026-12-13 05:12:26,515 [    INFO] [296/359] sub-M2-3/sub-M2-3_ses-20221018T173220_image+ophys/3835d1d0-de35-40a1-a41b-bb4713509f6d_external_file_0.mp4: OK
+2026-12-13 05:12:26,578 [    INFO] [297/359] sub-M2-3/sub-M2-3_ses-20221017T165153_image+ophys/fec62c14-925a-404e-82bb-a170ecf93ce9_external_file_0.mp4: OK
+2026-12-13 05:12:26,639 [    INFO] [298/359] sub-M2-3/sub-M2-3_ses-20221031T162657_image+ophys/ad14800c-2aba-45a9-b566-16d50a1d00be_external_file_0.mp4: OK
+2026-12-13 05:12:26,700 [    INFO] [299/359] sub-M2-3/sub-M2-3_ses-20221101T152142_image+ophys/14b1d994-8820-4b29-b34a-9972a0280bab_external_file_0.mp4: OK
+2026-12-13 05:12:26,759 [    INFO] [300/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221227T143037_behavior+image+ophys/6cf9268b-6d61-4360-9f90-83c9ed371a23_external_file_0.mp4: OK
+2026-12-13 05:12:26,818 [    INFO] [301/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20230216T144639_behavior+image+ophys/93f98927-af26-491f-9f9d-87275f6dfd11_external_file_0.mp4: OK
+2026-12-13 05:12:26,877 [    INFO] [302/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221221T130732_behavior+image+ophys/47ed27c3-c88a-456a-8df3-ad627fb50e2d_external_file_0.mp4: OK
+2026-12-13 05:12:26,938 [    INFO] [303/359] sub-Cohort10-M5-1/sub-Cohort10-M5-1_ses-20220828T130518_behavior+image+ophys/d23bb198-a80e-4c39-872b-f1cc8fd94bc8_external_file_0.mp4: OK
+2026-12-13 05:12:26,998 [    INFO] [304/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230218T122550_behavior+image+ophys/30c68b1c-c936-48e4-abe0-d6b85516c60a_external_file_0.mp4: OK
+2026-12-13 05:12:27,058 [    INFO] [305/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221227T131007_behavior+image+ophys/0b2cfb8a-8379-41e0-830f-ec120a779a49_external_file_0.mp4: OK
+2026-12-13 05:12:27,118 [    INFO] [306/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230216T133524_behavior+image+ophys/7bcf61b6-879a-4b5b-925b-74f7a23efe14_external_file_0.mp4: OK
+2026-12-13 05:12:27,177 [    INFO] [307/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221221T115128_behavior+image+ophys/8e6822d1-9027-4a55-83dc-bde6aaad1e83_external_file_0.mp4: OK
+2026-12-13 05:12:27,236 [    INFO] [308/359] sub-Cohort10-M5-2/sub-Cohort10-M5-2_ses-20220828T145707_behavior+image+ophys/2af5d865-c6f0-4dfb-8113-8befbd73bffe_external_file_0.mp4: OK
+2026-12-13 05:12:27,296 [    INFO] [309/359] sub-M2-2/sub-M2-2_ses-20221101T145942_image+ophys/91040684-6486-44ae-9d73-0919994363e6_external_file_0.mp4: OK
+2026-12-13 05:12:27,355 [    INFO] [310/359] sub-M2-2/sub-M2-2_ses-20221031T160908_image+ophys/1cecab55-9b96-4de2-9d43-f7f393a1e508_external_file_0.mp4: OK
+2026-12-13 05:12:27,415 [    INFO] [311/359] sub-M2-2/sub-M2-2_ses-20221018T171236_image+ophys/2add180d-9c59-4d5d-b38f-c1c9c082a855_external_file_0.mp4: OK
+2026-12-13 05:12:27,474 [    INFO] [312/359] sub-M2-2/sub-M2-2_ses-20221017T163052_image+ophys/0a0624ac-1353-465f-b8d0-a61ef0314b17_external_file_0.mp4: OK
+2026-12-13 05:12:27,533 [    INFO] [313/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221227T155926_behavior+image+ophys/0dcf8a86-0abe-463c-bbb7-f45877507eab_external_file_0.mp4: OK
+2026-12-13 05:12:27,593 [    INFO] [314/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221221T142319_behavior+image+ophys/91c34497-ac8d-4303-bf5a-18dac2d148e0_external_file_0.mp4: OK
+2026-12-13 05:12:27,652 [    INFO] [315/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230126T145428_behavior+image+ophys/66b589ba-0498-461d-b58c-329682a503c1_external_file_0.mp4: OK
+2026-12-13 05:12:27,709 [    INFO] [316/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230119T151326_behavior+image+ophys/6d4d6f64-4c74-41ff-87c0-0d4017ea1ad0_external_file_0.mp4: OK
+2026-12-13 05:12:27,768 [    INFO] [317/359] sub-Cohort9-M5-1/sub-Cohort9-M5-1_ses-20220123T135022_behavior+image+ophys/633c2b5c-8f31-466b-ac41-bdec43050faf_external_file_0.mp4: OK
+2026-12-13 05:12:27,828 [    INFO] [318/359] sub-Cohort16-M2-1/sub-Cohort16-M2-1_ses-20230323T100316_behavior+image+ophys/8cf09511-3b23-492e-9946-451c1d4c4279_external_file_0.mp4: OK
+2026-12-13 05:12:27,888 [    INFO] [319/359] sub-Cohort10-M2-2/sub-Cohort10-M2-2_ses-20220828T114704_behavior+image+ophys/48221791-b013-44a0-aa0b-75f62e7a14da_external_file_0.mp4: OK
+2026-12-13 05:12:27,949 [    INFO] [320/359] sub-M1-3/sub-M1-3_ses-20221101T141533_image+ophys/9ad286ea-b5f7-4901-81a3-fb5480c50719_external_file_0.mp4: OK
+2026-12-13 05:12:28,011 [    INFO] [321/359] sub-M1-3/sub-M1-3_ses-20221031T152334_image+ophys/b0eb8a42-1c88-4c1e-9915-e57538eff4a1_external_file_0.mp4: OK
+2026-12-13 05:12:28,070 [    INFO] [322/359] sub-M1-3/sub-M1-3_ses-20221017T154816_image+ophys/d7301cb2-286a-4b41-bc8a-721c0f7a5b21_external_file_0.mp4: OK
+2026-12-13 05:12:28,130 [    INFO] [323/359] sub-M1-3/sub-M1-3_ses-20221018T175241_image+ophys/2a98629a-7c43-4aa0-addf-6a9f53edcc3b_external_file_0.mp4: OK
+2026-12-13 05:12:28,190 [    INFO] [324/359] sub-Cohort16-M2-2/sub-Cohort16-M2-2_ses-20230323T115435_behavior+image+ophys/1316319c-bf01-4cc9-9351-1941af133162_external_file_0.mp4: OK
+2026-12-13 05:12:28,250 [    INFO] [325/359] sub-Cohort16-M2-4/sub-Cohort16-M2-4_ses-20230324T165949_behavior+image+ophys/f974baa8-2884-4b74-920d-3f00cd04944c_external_file_0.mp4: OK
+2026-12-13 05:12:28,314 [    INFO] [326/359] sub-Cohort9-M5-3/sub-Cohort9-M5-3_ses-20220123T163320_behavior+image+ophys/42d20a6a-df59-40fb-b919-91a3621183ae_external_file_0.mp4: OK
+2026-12-13 05:12:28,374 [    INFO] [327/359] sub-Cohort9-M4-2/sub-Cohort9-M4-2_ses-20220123T111628_behavior+image+ophys/0084a64c-dc0a-4883-b458-d0d53a3afbb0_external_file_0.mp4: OK
+2026-12-13 05:12:28,433 [    INFO] [328/359] sub-Cohort9-M4-1/sub-Cohort9-M4-1_ses-20220123T100123_behavior+image+ophys/23866b5b-46a6-424a-9b70-72bf7606ab96_external_file_0.mp4: OK
+2026-12-13 05:12:28,493 [    INFO] [329/359] sub-Cohort16-M3-4/sub-Cohort16-M3-4_ses-20230323T150219_behavior+image+ophys/a26afe7d-6f98-4ec8-9d2c-2cf7226e7d3f_external_file_0.mp4: OK
+2026-12-13 05:12:28,553 [    INFO] [330/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221227T120154_behavior+image+ophys/6b035cd3-2f1f-4886-87b8-c8f6e682f4cc_external_file_0.mp4: OK
+2026-12-13 05:12:28,614 [    INFO] [331/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230216T121116_behavior+image+ophys/32cb2fd7-af0c-4307-8184-d039d96b37ce_external_file_0.mp4: OK
+2026-12-13 05:12:28,673 [    INFO] [332/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230218T103905_behavior+image+ophys/ec60aa50-02f4-4ad2-94f1-1a590fadba8a_external_file_0.mp4: OK
+2026-12-13 05:12:28,732 [    INFO] [333/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221221T103459_behavior+image+ophys/a2c18e5e-dcfc-437e-ac32-005fc5064bea_external_file_0.mp4: OK
+2026-12-13 05:12:28,792 [    INFO] [334/359] sub-Cohort9-M4-3/sub-Cohort9-M4-3_ses-20220123T124108_behavior+image+ophys/ef90c490-a28c-41dc-9a2c-9c4ec0a4de62_external_file_0.mp4: OK
+2026-12-13 05:12:28,852 [    INFO] [335/359] sub-M1-1/sub-M1-1_ses-20221031T143519_image+ophys/2380bf44-4163-4434-b14a-89b9f0cbd55c_external_file_0.mp4: OK
+2026-12-13 05:12:28,911 [    INFO] [336/359] sub-M1-1/sub-M1-1_ses-20221018T154838_image+ophys/e4294eec-d0d5-4a28-81bc-135578d96e1e_external_file_0.mp4: OK
+2026-12-13 05:12:28,969 [    INFO] [337/359] sub-M1-1/sub-M1-1_ses-20221017T145811_image+ophys/722bc20b-240c-49e2-9d52-43a2423d08d7_external_file_0.mp4: OK
+2026-12-13 05:12:29,029 [    INFO] [338/359] sub-M1-1/sub-M1-1_ses-20221101T133149_image+ophys/8d2d1493-08b1-49a4-b2e4-9f0835ce09c6_external_file_0.mp4: OK
+2026-12-13 05:12:29,092 [    INFO] [339/359] sub-M1-2/sub-M1-2_ses-20221031T135545_image+ophys/001b9a1a-c7b7-4b0e-a11c-6ea29eb8e3cf_external_file_0.mp4: OK
+2026-12-13 05:12:29,154 [    INFO] [340/359] sub-M1-2/sub-M1-2_ses-20221017T152528_image+ophys/59f8b3ff-9829-429d-9b13-4ef9dd0446f4_external_file_0.mp4: OK
+2026-12-13 05:12:29,215 [    INFO] [341/359] sub-M1-2/sub-M1-2_ses-20221101T135545_image+ophys/3d920e17-12c2-4896-aa65-4f13dc638672_external_file_0.mp4: OK
+2026-12-13 05:12:29,278 [    INFO] [342/359] sub-M1-2/sub-M1-2_ses-20221018T161117_image+ophys/d8c352df-1cf5-44b4-b6db-76cb9247e4cc_external_file_0.mp4: OK
+2026-12-13 05:12:29,339 [    INFO] [343/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221221T115115_behavior+image+ophys/cada246c-faf7-460d-bd17-a9fdd84750a7_external_file_0.mp4: OK
+2026-12-13 05:12:29,400 [    INFO] [344/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221227T131038_behavior+image+ophys/477a55b0-6610-45d9-ab09-373908490de0_external_file_0.mp4: OK
+2026-12-13 05:12:29,460 [    INFO] [345/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230218T124133_behavior+image+ophys/9e453ca5-c33f-4f37-95f2-ef1f45c3d07a_external_file_0.mp4: OK
+2026-12-13 05:12:29,523 [    INFO] [346/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230216T134752_behavior+image+ophys/1dc2d6e8-e728-475f-85bf-f1c56794f7aa_external_file_0.mp4: OK
+2026-12-13 05:12:29,585 [    INFO] [347/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221221T142324_behavior+image+ophys/61416b2f-63c6-45e2-a05e-2ff776529273_external_file_0.mp4: OK
+2026-12-13 05:12:29,647 [    INFO] [348/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230126T144321_behavior+image+ophys/461c9001-7a79-4418-8450-1e7796d4efd0_external_file_0.mp4: OK
+2026-12-13 05:12:29,710 [    INFO] [349/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230130T135457_behavior+image+ophys/26c32daa-6895-4ddc-a14c-04aa3816c0ca_external_file_0.mp4: OK
+2026-12-13 05:12:29,773 [    INFO] [350/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221227T155919_behavior+image+ophys/3e5fbb81-6ad6-4ab3-a50c-c70f103dced0_external_file_0.mp4: OK
+2026-12-13 05:12:29,836 [    INFO] [351/359] sub-Cohort16-M2-3/sub-Cohort16-M2-3_ses-20230324T153322_behavior+image+ophys/36ddb2bd-db9a-4b8a-a7ee-036f3a1782bc_external_file_0.mp4: OK
+2026-12-13 05:12:29,899 [    INFO] [352/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230218T112540_behavior+image+ophys/ce34fdd3-3387-4b13-8356-ef22e067e8ba_external_file_0.mp4: OK
+2026-12-13 05:12:29,961 [    INFO] [353/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20221221T103450_behavior+image+ophys/08e9faaa-7ac4-4b56-b77f-80773bad3184_external_file_0.mp4: OK
+2026-12-13 05:12:30,022 [    INFO] [354/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230216T124108_behavior+image+ophys/d1fc9b71-aa4d-479f-97b1-825e35404467_external_file_0.mp4: OK
+2026-12-13 05:12:30,084 [    INFO] [355/359] sub-Cohort16-M1-3/sub-Cohort16-M1-3_ses-20230324T153316_behavior+image+ophys/ec0cdab6-77de-4715-a14e-3a248ce9355e_external_file_0.mp4: OK
+2026-12-13 05:12:30,148 [    INFO] [356/359] sub-Cohort10-M2-1/sub-Cohort10-M2-1_ses-20220828T101222_behavior+image+ophys/9345a8c3-6eec-4b1d-9f9c-a7d7c95e7234_external_file_0.mp4: OK
+2026-12-13 05:12:30,210 [    INFO] [357/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221221T153631_behavior+image+ophys/6335000d-4449-42ce-b6af-b6f6281dd3ff_external_file_0.mp4: OK
+2026-12-13 05:12:30,268 [    INFO] [358/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221227T170608_behavior+image+ophys/f1a5f883-dde3-48de-8d5a-193e2583b04b_external_file_0.mp4: OK
+2026-12-13 05:12:30,329 [    INFO] [359/359] sub-Cohort16-M3-3/sub-Cohort16-M3-3_ses-20230323T132902_behavior+image+ophys/d8336cc4-0bf8-4f4b-a253-c8c2c3de3552_external_file_0.mp4: OK
+2026-12-13 05:12:31,872 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 492
+By severity:
+  ERROR: 77
+  WARNING: 56
+  INFO: 359
+By validator:
+  dandi: 359
+  nwbinspector: 133
+By standard:
+  DANDI-LAYOUT: 359
+  N/A: 133
+2026-12-13 05:12:31,872 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.10.45Z-3996.log
+2026-12-13 05:12:32,455 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.12.32Z-68901.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
