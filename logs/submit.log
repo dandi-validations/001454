@@ -1,0 +1,829 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-26T13:33:56+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-26T13:33:56+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001454 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001454 --output ./derivatives bash './code/run.sh' '.' '001454' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001454/draft/dandiset.yaml?versionId=9eEFRpuciOE0x2.ycZj06fdsPtkxbDL9'"...
+2026-12-26T13:33:56+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001454 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M2-1/sub-Cohort10-M2-1_ses-20220828T101222_behavior+image+ophys/9345a8c3-6eec-4b1d-9f9c-a7d7c95e7234_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M2-2/sub-Cohort10-M2-2_ses-20220828T114704_behavior+image+ophys/48221791-b013-44a0-aa0b-75f62e7a14da_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M5-2/sub-Cohort10-M5-2_ses-20220828T145707_behavior+image+ophys/2af5d865-c6f0-4dfb-8113-8befbd73bffe_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M5-1/sub-Cohort10-M5-1_ses-20220828T130518_behavior+image+ophys/d23bb198-a80e-4c39-872b-f1cc8fd94bc8_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20221221T103450_behavior+image+ophys/08e9faaa-7ac4-4b56-b77f-80773bad3184_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230216T124108_behavior+image+ophys/d1fc9b71-aa4d-479f-97b1-825e35404467_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230218T112540_behavior+image+ophys/ce34fdd3-3387-4b13-8356-ef22e067e8ba_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221221T115115_behavior+image+ophys/cada246c-faf7-460d-bd17-a9fdd84750a7_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221227T131038_behavior+image+ophys/477a55b0-6610-45d9-ab09-373908490de0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230216T134752_behavior+image+ophys/1dc2d6e8-e728-475f-85bf-f1c56794f7aa_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230218T124133_behavior+image+ophys/9e453ca5-c33f-4f37-95f2-ef1f45c3d07a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221221T130724_behavior+image+ophys/309fcac2-9e32-45d6-a9a4-8fbddd8d1142_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221227T143457_behavior+image+ophys/4f3fec8a-8dc7-420a-a11b-dd5bac9c9ad7_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230216T145823_behavior+image+ophys/ce333942-91e8-4db7-89be-024e4b0cc96f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230218T135642_behavior+image+ophys/7073845e-b692-4d61-9aaf-8a347079e8ea_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221221T103459_behavior+image+ophys/a2c18e5e-dcfc-437e-ac32-005fc5064bea_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221227T120154_behavior+image+ophys/6b035cd3-2f1f-4886-87b8-c8f6e682f4cc_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230216T121116_behavior+image+ophys/32cb2fd7-af0c-4307-8184-d039d96b37ce_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221221T115128_behavior+image+ophys/8e6822d1-9027-4a55-83dc-bde6aaad1e83_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230218T103905_behavior+image+ophys/ec60aa50-02f4-4ad2-94f1-1a590fadba8a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221227T131007_behavior+image+ophys/0b2cfb8a-8379-41e0-830f-ec120a779a49_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230216T133524_behavior+image+ophys/7bcf61b6-879a-4b5b-925b-74f7a23efe14_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230218T122550_behavior+image+ophys/30c68b1c-c936-48e4-abe0-d6b85516c60a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221221T130732_behavior+image+ophys/47ed27c3-c88a-456a-8df3-ad627fb50e2d_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221227T143037_behavior+image+ophys/6cf9268b-6d61-4360-9f90-83c9ed371a23_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20230216T144639_behavior+image+ophys/93f98927-af26-491f-9f9d-87275f6dfd11_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221221T142319_behavior+image+ophys/91c34497-ac8d-4303-bf5a-18dac2d148e0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221227T155926_behavior+image+ophys/0dcf8a86-0abe-463c-bbb7-f45877507eab_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230119T151326_behavior+image+ophys/6d4d6f64-4c74-41ff-87c0-0d4017ea1ad0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230126T145428_behavior+image+ophys/66b589ba-0498-461d-b58c-329682a503c1_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221221T142324_behavior+image+ophys/61416b2f-63c6-45e2-a05e-2ff776529273_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221227T155919_behavior+image+ophys/3e5fbb81-6ad6-4ab3-a50c-c70f103dced0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230126T144321_behavior+image+ophys/461c9001-7a79-4418-8450-1e7796d4efd0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230130T135457_behavior+image+ophys/26c32daa-6895-4ddc-a14c-04aa3816c0ca_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221221T153631_behavior+image+ophys/6335000d-4449-42ce-b6af-b6f6281dd3ff_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221227T170608_behavior+image+ophys/f1a5f883-dde3-48de-8d5a-193e2583b04b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M1-2/sub-Cohort16-M1-2_ses-20230323T115428_behavior+image+ophys/bce29ce6-fd3b-48e5-8fa8-72e1c4889c9c_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M1-3/sub-Cohort16-M1-3_ses-20230324T153316_behavior+image+ophys/ec0cdab6-77de-4715-a14e-3a248ce9355e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M1-4/sub-Cohort16-M1-4_ses-20230324T165942_behavior+image+ophys/a64bc76d-b228-4e78-afbe-1697a69afb91_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-1/sub-Cohort16-M2-1_ses-20230323T100316_behavior+image+ophys/8cf09511-3b23-492e-9946-451c1d4c4279_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-2/sub-Cohort16-M2-2_ses-20230323T115435_behavior+image+ophys/1316319c-bf01-4cc9-9351-1941af133162_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-3/sub-Cohort16-M2-3_ses-20230324T153322_behavior+image+ophys/36ddb2bd-db9a-4b8a-a7ee-036f3a1782bc_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-4/sub-Cohort16-M2-4_ses-20230324T165949_behavior+image+ophys/f974baa8-2884-4b74-920d-3f00cd04944c_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-1/sub-Cohort16-M3-1_ses-20230324T130302_behavior+image+ophys/eee7c8cd-bfe0-49a5-85a9-88776965648b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-2/sub-Cohort16-M3-2_ses-20230323T115440_behavior+image+ophys/2ebd16fd-4a0c-496c-9bae-e3fbb05c8e4a_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-3/sub-Cohort16-M3-3_ses-20230323T132902_behavior+image+ophys/d8336cc4-0bf8-4f4b-a253-c8c2c3de3552_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-4/sub-Cohort16-M3-4_ses-20230323T150219_behavior+image+ophys/a26afe7d-6f98-4ec8-9d2c-2cf7226e7d3f_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M4-1/sub-Cohort9-M4-1_ses-20220123T100123_behavior+image+ophys/23866b5b-46a6-424a-9b70-72bf7606ab96_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M4-2/sub-Cohort9-M4-2_ses-20220123T111628_behavior+image+ophys/0084a64c-dc0a-4883-b458-d0d53a3afbb0_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M4-3/sub-Cohort9-M4-3_ses-20220123T124108_behavior+image+ophys/ef90c490-a28c-41dc-9a2c-9c4ec0a4de62_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M5-1/sub-Cohort9-M5-1_ses-20220123T135022_behavior+image+ophys/633c2b5c-8f31-466b-ac41-bdec43050faf_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M5-2/sub-Cohort9-M5-2_ses-20220123T150746_behavior+image+ophys/ab3cf573-4200-4a84-bfb3-9945d4233778_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M5-3/sub-Cohort9-M5-3_ses-20220123T163320_behavior+image+ophys/42d20a6a-df59-40fb-b919-91a3621183ae_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221017T145811_image+ophys/722bc20b-240c-49e2-9d52-43a2423d08d7_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221018T154838_image+ophys/e4294eec-d0d5-4a28-81bc-135578d96e1e_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221031T143519_image+ophys/2380bf44-4163-4434-b14a-89b9f0cbd55c_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221101T133149_image+ophys/8d2d1493-08b1-49a4-b2e4-9f0835ce09c6_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221017T152528_image+ophys/59f8b3ff-9829-429d-9b13-4ef9dd0446f4_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221018T161117_image+ophys/d8c352df-1cf5-44b4-b6db-76cb9247e4cc_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221031T135545_image+ophys/001b9a1a-c7b7-4b0e-a11c-6ea29eb8e3cf_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221101T135545_image+ophys/3d920e17-12c2-4896-aa65-4f13dc638672_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221017T154816_image+ophys/d7301cb2-286a-4b41-bc8a-721c0f7a5b21_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221018T175241_image+ophys/2a98629a-7c43-4aa0-addf-6a9f53edcc3b_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221031T152334_image+ophys/b0eb8a42-1c88-4c1e-9915-e57538eff4a1_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221101T141533_image+ophys/9ad286ea-b5f7-4901-81a3-fb5480c50719_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221017T160838_image+ophys/94137f1d-1f7b-4ab6-b330-b27f59bbd1cb_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221018T163223_image+ophys/d9d70871-9516-40d1-90cb-43b6f252d0ed_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221031T154410_image+ophys/5c9221f1-2476-4bd0-bae9-0a85111321d1_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221101T143524_image+ophys/aa624575-1303-4752-8006-85c1f16c4153_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221017T163052_image+ophys/0a0624ac-1353-465f-b8d0-a61ef0314b17_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221018T171236_image+ophys/2add180d-9c59-4d5d-b38f-c1c9c082a855_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221031T160908_image+ophys/1cecab55-9b96-4de2-9d43-f7f393a1e508_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221101T145942_image+ophys/91040684-6486-44ae-9d73-0919994363e6_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221017T165153_image+ophys/fec62c14-925a-404e-82bb-a170ecf93ce9_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221018T173220_image+ophys/3835d1d0-de35-40a1-a41b-bb4713509f6d_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221031T162657_image+ophys/ad14800c-2aba-45a9-b566-16d50a1d00be_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221101T152142_image+ophys/14b1d994-8820-4b29-b34a-9972a0280bab_external_file_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20221221T103450_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M2-2/sub-Cohort10-M2-2_ses-20220828T114704_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M5-1/sub-Cohort10-M5-1_ses-20220828T130518_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M2-1/sub-Cohort10-M2-1_ses-20220828T101222_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort10-M5-2/sub-Cohort10-M5-2_ses-20220828T145707_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230216T124108_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230218T112540_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221221T115115_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221227T131038_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221221T130724_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230216T134752_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230218T124133_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221227T143457_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221221T103459_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230218T135642_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230216T145823_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221227T120154_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230218T103905_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230216T121116_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221221T115128_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230218T122550_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221227T131007_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221221T130732_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230216T133524_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221227T143037_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221221T142319_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20230216T144639_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221227T155926_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221221T142324_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230119T151326_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230126T145428_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221227T155919_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230126T144321_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221221T153631_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221227T170608_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230130T135457_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M1-2/sub-Cohort16-M1-2_ses-20230323T115428_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M1-3/sub-Cohort16-M1-3_ses-20230324T153316_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M1-4/sub-Cohort16-M1-4_ses-20230324T165942_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-1/sub-Cohort16-M2-1_ses-20230323T100316_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-2/sub-Cohort16-M2-2_ses-20230323T115435_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-v1v2ml_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-f2ayok_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-ckkjba_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-euj2fr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-I8-3-female-2025-03-27/sub-2631-I8-3-female-2025-03-27_ses-20250327_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J8-3-female-2025-04-01/sub-2631-J8-3-female-2025-04-01_ses-20250401_obj-2zckvj_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-1icnpop_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J8-3-female-2025-04-01/sub-2631-J8-3-female-2025-04-01_ses-20250401_obj-p4b0wy_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-1uslifc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-4pwns7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-11i5jek_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-17bj2ne_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-6w0mex_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-95oj92_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-2631-K8-3-female-2025-04-03/sub-2631-K8-3-female-2025-04-03_ses-20250403_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-3/sub-Cohort16-M2-3_ses-20230324T153322_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-1/sub-Cohort16-M3-1_ses-20230324T130302_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M2-4/sub-Cohort16-M2-4_ses-20230324T165949_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-2/sub-Cohort16-M3-2_ses-20230323T115440_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-3/sub-Cohort16-M3-3_ses-20230323T132902_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort16-M3-4/sub-Cohort16-M3-4_ses-20230323T150219_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M4-1/sub-Cohort9-M4-1_ses-20220123T100123_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M4-2/sub-Cohort9-M4-2_ses-20220123T111628_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M4-3/sub-Cohort9-M4-3_ses-20220123T124108_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M5-1/sub-Cohort9-M5-1_ses-20220123T135022_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221017T145811_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M5-2/sub-Cohort9-M5-2_ses-20220123T150746_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221018T154838_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-female-2024-08-22/sub-M1-1-female-2024-08-22_ses-20240822_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-11i5ulc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-170w155_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221031T143519_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-4iv8r0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1/sub-M1-1_ses-20221101T133149_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-4nocfc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-1nl0ksa_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-gyxcqe_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-hf9nov_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-Cohort9-M5-3/sub-Cohort9-M5-3_ses-20220123T163320_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-crat3i_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-10csnky_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-2oy573_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-d3jwsu_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-f6en48_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221031T135545_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221017T152528_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221101T135545_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-2/sub-M1-2_ses-20221018T161117_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-12dcvol_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221017T154816_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1t6te5b_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1aebv7z_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1xeql1q_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221018T175241_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1yxzwjl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-g79nw4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221101T141533_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M1-3/sub-M1-3_ses-20221031T152334_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-female-2024-08-20/sub-M2-1-female-2024-08-20_ses-20240820_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1ehb7uf_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1iylgr6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1kr17n3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221017T160838_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1w3t1ps_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221018T163223_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221031T154410_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1/sub-M2-1_ses-20221101T143524_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-73zk1w_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-d5ifrq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-h7w9iq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-female-2024-08-21/sub-M2-2-female-2024-08-21_ses-20240821_obj-1craycm_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-female-2024-08-21/sub-M2-2-female-2024-08-21_ses-20240821_obj-1o0zf0j_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-19iwe0j_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221017T163052_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221031T160908_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221101T145942_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2/sub-M2-2_ses-20221018T171236_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-1fr61jg_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-1sjo4y5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-drgikk_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-edlgdc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-ejnk4e_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-hv1eyw_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3-female-2024-08-21/sub-M2-3-female-2024-08-21_ses-20240821_obj-127u0uq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3-female-2024-08-21/sub-M2-3-female-2024-08-21_ses-20240821_obj-xethm9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3-male-2022-07-30/sub-M2-3-male-2022-07-30_ses-20220730_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221017T165153_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221018T173220_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1kztb0r_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221031T162657_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1ngmnzz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-3/sub-M2-3_ses-20221101T152142_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1rpaeng_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1ooksgq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1s0vr74_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-79jqri_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-k5783i_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-uf8hz2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-v65w0i_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-nb0lo8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-1y84wnt_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-sk3x9d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-1nhdlgl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-yuwp7z_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-bk7wp9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-1qayspg_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-dgmjic_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-ezf3r4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-fun5dq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-g0nina_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-goqrt1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-1u1g552_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-1yxdwog_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-7qakf1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2024-07-19/sub-M3-1-male-2024-07-19_ses-20240719_obj-flyizt_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-nfqizq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-1-male-2024-07-19/sub-M3-1-male-2024-07-19_ses-20240719_obj-sb853d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1b6fx6p_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1wdr3le_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1t8gsh5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1wywocy_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-2i15og_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-a05sdi_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-i4h7n_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-jt44fz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-jl2mcr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-lisg9z_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-temp1i_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-uc7k1h_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-3-male-2022-07-01/sub-M3-3-male-2022-07-01_ses-20220701_obj-gdsdh9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-19s2r47_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-3-male-2022-07-01/sub-M3-3-male-2022-07-01_ses-20220701_obj-xry405_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-1b7s988_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-utpwue_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-1i4rww0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-11vimlr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-57vt3m_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-c9968w_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-egabti_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-tyl79e_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-18c5jcy_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-139lceb_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-1uk63ew_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-female-2024-09-06/sub-M4-1-female-2024-09-06_ses-20240906_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-f5ldik_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-qj28gp_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-wv0cvv_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1dv4b9o_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-13brkl1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-10w6td4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1eanbar_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-c5s4er_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-efwfde_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1j2jfgq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1vpkekc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1l7p9mf_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-sfuhv1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-10kq7a0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-126tk4y_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-1stigz6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-1xjto42_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-tb2pxv_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-11ymxr3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-12u3v1d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-1nmddve_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-1wy67th_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-female-2024-09-06/sub-M4-2-female-2024-09-06_ses-20240906_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-ba9p89_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-btlgng_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-p2l04t_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-qe54nr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1xkqqez_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1fytvy7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1w3y4fk_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-cw74ko_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-hz3hto_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-kyd3vy_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-q91zz7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-vk8xca_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-vvtg5h_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-15eign7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-cbbfjt_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-2jf70d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-female-2024-09-05/sub-M4-3-female-2024-09-05_ses-20240905_obj-1niteox_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-17o5exk_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-1dcbuso_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-female-2024-09-05/sub-M4-3-female-2024-09-05_ses-20240905_obj-mhz14d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-3xnzbz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-59tkfh_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-5fvzsa_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-gb082h_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-ajusfn_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-cko14d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-n0wd8f_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-n662au_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-z0odku_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1ag6ahq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1g005yz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1bzl5ss_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1ssb8kr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1gz1bom_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1q4jdx_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1wdiogb_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1xak4yo_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-evvry0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1lun069_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-n645p0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-1dzsag5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-7m2smv_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-gqn7ab_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-ghcq2f_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-ndk4af_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-q7k3hi_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-sc93ao_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-1m7ktvs_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-elip3y_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-iql0r9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-kygnx7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-1kjuuu5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-1tmpbt4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-39a1ov_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-ctawn0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-i7lmtf_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-or813q_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-vf25wa_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-vr14db_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1551yrl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1p87hnh_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1kq00p8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1plzb3q_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1rl5hgi_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1udovxf_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-5tutrn_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-3ej3pt_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-10zc1a3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-13c840p_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-m8fi4n_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-1cw7zbj_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-1i1wwhm_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-hirjcn_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001454/sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-wyqgm2_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 359)
+Registered 359 of 359 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001454 (--missing-file-content=stream, -J 8) ===
+2026-12-26 13:34:03,158 [    INFO] Validating 359 files
+2026-12-26 13:34:12,984 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:13,140 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:13,217 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:13,529 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:13,543 [    INFO] [1/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-n662au_icephys.nwb: OK
+2026-12-26 13:34:13,587 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:13,674 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:13,810 [    INFO] [2/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-ajusfn_icephys.nwb: OK
+2026-12-26 13:34:13,908 [    INFO] [3/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-z0odku_icephys.nwb: OK
+2026-12-26 13:34:14,103 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:14,128 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:34:14,240 [    INFO] [4/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-cko14d_icephys.nwb: OK
+2026-12-26 13:34:14,382 [    INFO] [5/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-1dcbuso_icephys.nwb: OK
+2026-12-26 13:34:14,456 [    INFO] [6/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-17o5exk_icephys.nwb: OK
+2026-12-26 13:34:14,814 [    INFO] [7/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-n0wd8f_icephys.nwb: OK
+2026-12-26 13:34:14,816 [    INFO] [8/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-3xnzbz_icephys.nwb: OK
+2026-12-26 13:34:15,848 [    INFO] [9/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-gb082h_icephys.nwb: OK
+2026-12-26 13:34:16,010 [    INFO] [10/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-5fvzsa_icephys.nwb: OK
+2026-12-26 13:34:16,219 [    INFO] [11/359] sub-M4-3-male-2022-07-17/sub-M4-3-male-2022-07-17_ses-20220717_obj-59tkfh_icephys.nwb: OK
+2026-12-26 13:34:16,550 [    INFO] [12/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-ckkjba_icephys.nwb: OK
+2026-12-26 13:34:16,773 [    INFO] [13/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-f2ayok_icephys.nwb: OK
+2026-12-26 13:34:17,007 [    INFO] [14/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-v1v2ml_icephys.nwb: OK
+2026-12-26 13:34:17,249 [    INFO] [15/359] sub-2631-J8-1-female-2025-03-31/sub-2631-J8-1-female-2025-03-31_ses-20250331_obj-euj2fr_icephys.nwb: OK
+2026-12-26 13:34:17,884 [    INFO] [16/359] sub-Cohort16-M3-2/sub-Cohort16-M3-2_ses-20230323T115440_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:18,384 [    INFO] [17/359] sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-4pwns7_icephys.nwb: OK
+2026-12-26 13:34:18,617 [    INFO] [18/359] sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-1icnpop_icephys.nwb: OK
+2026-12-26 13:34:18,668 [    INFO] [19/359] sub-2631-J9-female-2025-03-28/sub-2631-J9-female-2025-03-28_ses-20250328_obj-1uslifc_icephys.nwb: OK
+2026-12-26 13:34:18,729 [    INFO] [20/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-q7k3hi_icephys.nwb: OK
+2026-12-26 13:34:19,261 [    INFO] [21/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-1dzsag5_icephys.nwb: OK
+2026-12-26 13:34:19,420 [    INFO] [22/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-7m2smv_icephys.nwb: OK
+2026-12-26 13:34:19,516 [    INFO] [23/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-ndk4af_icephys.nwb: OK
+2026-12-26 13:34:20,153 [    INFO] [24/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-sc93ao_icephys.nwb: OK
+2026-12-26 13:34:20,691 [    INFO] [25/359] sub-M5-2-male-2022-08-03/sub-M5-2-male-2022-08-03_ses-20220803_obj-ghcq2f_icephys.nwb: OK
+2026-12-26 13:34:20,919 [    INFO] [26/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-kygnx7_icephys.nwb: OK
+2026-12-26 13:34:21,025 [    INFO] [27/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-iql0r9_icephys.nwb: OK
+2026-12-26 13:34:21,095 [    INFO] [28/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-elip3y_icephys.nwb: OK
+2026-12-26 13:34:21,483 [    INFO] [29/359] sub-M5-3-male-2022-08-03/sub-M5-3-male-2022-08-03_ses-20220803_obj-1m7ktvs_icephys.nwb: OK
+2026-12-26 13:34:21,867 [    INFO] [30/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-d5ifrq_icephys.nwb: OK
+2026-12-26 13:34:22,066 [    INFO] [31/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1ehb7uf_icephys.nwb: OK
+2026-12-26 13:34:22,530 [    INFO] [32/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-73zk1w_icephys.nwb: OK
+2026-12-26 13:34:22,960 [    INFO] [33/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-h7w9iq_icephys.nwb: OK
+2026-12-26 13:34:23,155 [    INFO] [34/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1iylgr6_icephys.nwb: OK
+2026-12-26 13:34:23,594 [    INFO] [35/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1kr17n3_icephys.nwb: OK
+2026-12-26 13:34:23,708 [    INFO] [36/359] sub-M2-1-male-2022-07-29/sub-M2-1-male-2022-07-29_ses-20220729_obj-1w3t1ps_icephys.nwb: OK
+2026-12-26 13:34:23,782 [    INFO] [37/359] sub-M4-3-female-2024-09-05/sub-M4-3-female-2024-09-05_ses-20240905_obj-mhz14d_icephys.nwb: OK
+2026-12-26 13:34:24,183 [    INFO] [38/359] sub-M4-3-female-2024-09-05/sub-M4-3-female-2024-09-05_ses-20240905_obj-1niteox_icephys.nwb: OK
+2026-12-26 13:34:24,375 [    INFO] [39/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-1xjto42_icephys.nwb: OK
+2026-12-26 13:34:24,719 [    INFO] [40/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-126tk4y_icephys.nwb: OK
+2026-12-26 13:34:25,102 [    INFO] [41/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-1stigz6_icephys.nwb: OK
+2026-12-26 13:34:25,321 [    INFO] [42/359] sub-M4-1-male-2024-07-16/sub-M4-1-male-2024-07-16_ses-20240716_obj-10kq7a0_icephys.nwb: OK
+2026-12-26 13:34:26,263 [    INFO] [43/359] sub-Cohort9-M5-2/sub-Cohort9-M5-2_ses-20220123T150746_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:26,430 [    INFO] [44/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230216T124108_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:26,640 [    INFO] [45/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20221221T103450_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:26,658 [    INFO] [46/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230218T112540_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:27,042 [    INFO] [47/359] sub-Cohort16-M3-3/sub-Cohort16-M3-3_ses-20230323T132902_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:27,268 [    INFO] [48/359] sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-utpwue_icephys.nwb: OK
+2026-12-26 13:34:27,392 [    INFO] [49/359] sub-Cohort16-M2-4/sub-Cohort16-M2-4_ses-20230324T165949_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:27,676 [    INFO] [50/359] sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-19s2r47_icephys.nwb: OK
+2026-12-26 13:34:28,812 [    INFO] [51/359] sub-M3-3-female-2024-09-04/sub-M3-3-female-2024-09-04_ses-20240904_obj-1b7s988_icephys.nwb: OK
+2026-12-26 13:34:29,181 [    INFO] [52/359] sub-M1-3/sub-M1-3_ses-20221101T141533_image+ophys.nwb: 2 issues
+2026-12-26 13:34:29,520 [    INFO] [53/359] sub-2631-J8-3-female-2025-04-01/sub-2631-J8-3-female-2025-04-01_ses-20250401_obj-2zckvj_icephys.nwb: OK
+2026-12-26 13:34:29,611 [    INFO] [54/359] sub-M1-3/sub-M1-3_ses-20221031T152334_image+ophys.nwb: 2 issues
+2026-12-26 13:34:29,652 [    INFO] [55/359] sub-2631-J8-3-female-2025-04-01/sub-2631-J8-3-female-2025-04-01_ses-20250401_obj-p4b0wy_icephys.nwb: OK
+2026-12-26 13:34:29,830 [    INFO] [56/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-efwfde_icephys.nwb: OK
+2026-12-26 13:34:29,885 [    INFO] [57/359] sub-M1-3/sub-M1-3_ses-20221018T175241_image+ophys.nwb: 2 issues
+2026-12-26 13:34:29,953 [    INFO] [58/359] sub-M1-3/sub-M1-3_ses-20221017T154816_image+ophys.nwb: 2 issues
+2026-12-26 13:34:31,120 [    INFO] [59/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-c5s4er_icephys.nwb: OK
+2026-12-26 13:34:31,349 [    INFO] [60/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-tb2pxv_icephys.nwb: OK
+2026-12-26 13:34:31,554 [    INFO] [61/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1eanbar_icephys.nwb: OK
+2026-12-26 13:34:31,691 [    INFO] [62/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-13brkl1_icephys.nwb: OK
+2026-12-26 13:34:32,129 [    INFO] [63/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1dv4b9o_icephys.nwb: OK
+2026-12-26 13:34:32,151 [    INFO] [64/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-sfuhv1_icephys.nwb: OK
+2026-12-26 13:34:32,596 [    INFO] [65/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-10w6td4_icephys.nwb: OK
+2026-12-26 13:34:32,664 [    INFO] [66/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1vpkekc_icephys.nwb: OK
+2026-12-26 13:34:33,416 [    INFO] [67/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1l7p9mf_icephys.nwb: OK
+2026-12-26 13:34:33,699 [    INFO] [68/359] sub-M4-1-male-2022-07-13/sub-M4-1-male-2022-07-13_ses-20220713_obj-1j2jfgq_icephys.nwb: OK
+2026-12-26 13:34:33,903 [    INFO] [69/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1g005yz_icephys.nwb: OK
+2026-12-26 13:34:34,167 [    INFO] [70/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1lun069_icephys.nwb: OK
+2026-12-26 13:34:34,376 [    INFO] [71/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-gqn7ab_icephys.nwb: OK
+2026-12-26 13:34:34,566 [    INFO] [72/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1wdiogb_icephys.nwb: OK
+2026-12-26 13:34:34,707 [    INFO] [73/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1q4jdx_icephys.nwb: OK
+2026-12-26 13:34:35,265 [    INFO] [74/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1gz1bom_icephys.nwb: OK
+2026-12-26 13:34:35,653 [    INFO] [75/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-evvry0_icephys.nwb: OK
+2026-12-26 13:34:35,998 [    INFO] [76/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-1xak4yo_icephys.nwb: OK
+2026-12-26 13:34:36,265 [    INFO] [77/359] sub-M5-1-male-2022-08-01/sub-M5-1-male-2022-08-01_ses-20220801_obj-n645p0_icephys.nwb: OK
+2026-12-26 13:34:36,735 [    INFO] [78/359] sub-Cohort10-M2-2/sub-Cohort10-M2-2_ses-20220828T114704_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:36,943 [    INFO] [79/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-10zc1a3_icephys.nwb: OK
+2026-12-26 13:34:37,221 [    INFO] [80/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-wyqgm2_icephys.nwb: OK
+2026-12-26 13:34:37,240 [    INFO] [81/359] sub-Cohort9-M5-1/sub-Cohort9-M5-1_ses-20220123T135022_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:37,507 [    INFO] [82/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-hirjcn_icephys.nwb: OK
+2026-12-26 13:34:38,384 [    INFO] [83/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-13c840p_icephys.nwb: OK
+2026-12-26 13:34:38,900 [    INFO] [84/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-1cw7zbj_icephys.nwb: OK
+2026-12-26 13:34:38,909 [    INFO] [85/359] sub-M6-3-male-2022-07-27/sub-M6-3-male-2022-07-27_ses-20220727_obj-1i1wwhm_icephys.nwb: OK
+2026-12-26 13:34:39,199 [    INFO] [86/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-1i4rww0_icephys.nwb: OK
+2026-12-26 13:34:39,469 [    INFO] [87/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-tyl79e_icephys.nwb: OK
+2026-12-26 13:34:39,519 [    INFO] [88/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-c9968w_icephys.nwb: OK
+2026-12-26 13:34:39,702 [    INFO] [89/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-57vt3m_icephys.nwb: OK
+2026-12-26 13:34:40,327 [    INFO] [90/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-egabti_icephys.nwb: OK
+2026-12-26 13:34:40,766 [    INFO] [91/359] sub-M3-male-2021-02-17/sub-M3-male-2021-02-17_ses-20210217_obj-11vimlr_icephys.nwb: OK
+2026-12-26 13:34:41,033 [    INFO] [92/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1kq00p8_icephys.nwb: OK
+2026-12-26 13:34:41,321 [    INFO] [93/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1plzb3q_icephys.nwb: OK
+2026-12-26 13:34:41,592 [    INFO] [94/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-3ej3pt_icephys.nwb: OK
+2026-12-26 13:34:41,752 [    INFO] [95/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1rl5hgi_icephys.nwb: OK
+2026-12-26 13:34:41,926 [    INFO] [96/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1551yrl_icephys.nwb: OK
+2026-12-26 13:34:42,174 [    INFO] [97/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-5tutrn_icephys.nwb: OK
+2026-12-26 13:34:42,805 [    INFO] [98/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1udovxf_icephys.nwb: OK
+2026-12-26 13:34:42,945 [    INFO] [99/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-1p87hnh_icephys.nwb: OK
+2026-12-26 13:34:43,167 [    INFO] [100/359] sub-M6-2-male-2022-07-26/sub-M6-2-male-2022-07-26_ses-20220726_obj-m8fi4n_icephys.nwb: OK
+2026-12-26 13:34:44,026 [    INFO] [101/359] sub-Cohort16-M3-4/sub-Cohort16-M3-4_ses-20230323T150219_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:44,231 [    INFO] [102/359] sub-M4-1-female-2024-09-06/sub-M4-1-female-2024-09-06_ses-20240906_icephys.nwb: OK
+2026-12-26 13:34:44,290 [    INFO] [103/359] sub-Cohort16-M1-4/sub-Cohort16-M1-4_ses-20230324T165942_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:44,440 [    INFO] [104/359] sub-Cohort9-M5-3/sub-Cohort9-M5-3_ses-20220123T163320_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:45,200 [    INFO] [105/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221227T120154_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:45,518 [    INFO] [106/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230218T103905_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:45,560 [    INFO] [107/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230216T121116_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:46,133 [    INFO] [108/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221221T103459_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:46,824 [    INFO] [109/359] sub-M1-2/sub-M1-2_ses-20221031T135545_image+ophys.nwb: 2 issues
+2026-12-26 13:34:47,070 [    INFO] [110/359] sub-M1-2/sub-M1-2_ses-20221101T135545_image+ophys.nwb: 2 issues
+2026-12-26 13:34:47,094 [    INFO] [111/359] sub-M1-2/sub-M1-2_ses-20221018T161117_image+ophys.nwb: 2 issues
+2026-12-26 13:34:47,331 [    INFO] [112/359] sub-M2-3-male-2022-07-30/sub-M2-3-male-2022-07-30_ses-20220730_icephys.nwb: OK
+2026-12-26 13:34:47,452 [    INFO] [113/359] sub-M1-2/sub-M1-2_ses-20221017T152528_image+ophys.nwb: 2 issues
+2026-12-26 13:34:47,790 [    INFO] [114/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-6w0mex_icephys.nwb: OK
+2026-12-26 13:34:48,450 [    INFO] [115/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-95oj92_icephys.nwb: OK
+2026-12-26 13:34:48,555 [    INFO] [116/359] sub-Cohort9-M4-3/sub-Cohort9-M4-3_ses-20220123T124108_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:48,919 [    INFO] [117/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-11i5jek_icephys.nwb: OK
+2026-12-26 13:34:49,206 [    INFO] [118/359] sub-2631-K8-1-female-2025-04-02/sub-2631-K8-1-female-2025-04-02_ses-20250402_obj-17bj2ne_icephys.nwb: OK
+2026-12-26 13:34:49,566 [    INFO] [119/359] sub-M4-2-female-2024-09-06/sub-M4-2-female-2024-09-06_ses-20240906_icephys.nwb: OK
+2026-12-26 13:34:49,875 [    INFO] [120/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-ctawn0_icephys.nwb: OK
+2026-12-26 13:34:50,228 [    INFO] [121/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-1tmpbt4_icephys.nwb: OK
+2026-12-26 13:34:50,289 [    INFO] [122/359] sub-Cohort16-M2-1/sub-Cohort16-M2-1_ses-20230323T100316_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:50,842 [    INFO] [123/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-i7lmtf_icephys.nwb: OK
+2026-12-26 13:34:51,018 [    INFO] [124/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-vf25wa_icephys.nwb: OK
+2026-12-26 13:34:51,059 [    INFO] [125/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-vr14db_icephys.nwb: OK
+2026-12-26 13:34:51,595 [    INFO] [126/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-or813q_icephys.nwb: OK
+2026-12-26 13:34:51,983 [    INFO] [127/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-39a1ov_icephys.nwb: OK
+2026-12-26 13:34:52,024 [    INFO] [128/359] sub-M6-1-male-2022-07-25/sub-M6-1-male-2022-07-25_ses-20220725_obj-1kjuuu5_icephys.nwb: OK
+2026-12-26 13:34:52,665 [    INFO] [129/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-g0nina_icephys.nwb: OK
+2026-12-26 13:34:52,823 [    INFO] [130/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-1nhdlgl_icephys.nwb: OK
+2026-12-26 13:34:53,051 [    INFO] [131/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-ezf3r4_icephys.nwb: OK
+2026-12-26 13:34:53,063 [    INFO] [132/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-bk7wp9_icephys.nwb: OK
+2026-12-26 13:34:53,313 [    INFO] [133/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-1qayspg_icephys.nwb: OK
+2026-12-26 13:34:53,818 [    INFO] [134/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-goqrt1_icephys.nwb: OK
+2026-12-26 13:34:54,285 [    INFO] [135/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-fun5dq_icephys.nwb: OK
+2026-12-26 13:34:54,320 [    INFO] [136/359] sub-M3-1-male-2022-06-30/sub-M3-1-male-2022-06-30_ses-20220630_obj-dgmjic_icephys.nwb: OK
+2026-12-26 13:34:55,202 [    INFO] [137/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221227T143457_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:55,460 [    INFO] [138/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230218T135642_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:55,656 [    INFO] [139/359] sub-Cohort16-M1-2/sub-Cohort16-M1-2_ses-20230323T115428_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:55,708 [    INFO] [140/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230216T145823_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:55,717 [    INFO] [141/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221221T130724_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:56,140 [    INFO] [142/359] sub-M1-1/sub-M1-1_ses-20221101T133149_image+ophys.nwb: 2 issues
+2026-12-26 13:34:56,924 [    INFO] [143/359] sub-M1-1/sub-M1-1_ses-20221017T145811_image+ophys.nwb: 2 issues
+2026-12-26 13:34:57,115 [    INFO] [144/359] sub-M1-1/sub-M1-1_ses-20221018T154838_image+ophys.nwb: 2 issues
+2026-12-26 13:34:57,585 [    INFO] [145/359] sub-M1-1/sub-M1-1_ses-20221031T143519_image+ophys.nwb: 2 issues
+2026-12-26 13:34:58,038 [    INFO] [146/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221221T115128_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:58,356 [    INFO] [147/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230218T122550_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:58,481 [    INFO] [148/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221227T131007_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:58,526 [    INFO] [149/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230216T133524_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:34:58,646 [    INFO] [150/359] sub-M1-1-female-2024-08-22/sub-M1-1-female-2024-08-22_ses-20240822_icephys.nwb: OK
+2026-12-26 13:34:59,533 [    INFO] [151/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-1yxdwog_icephys.nwb: OK
+2026-12-26 13:34:59,705 [    INFO] [152/359] sub-Cohort10-M5-1/sub-Cohort10-M5-1_ses-20220828T130518_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:34:59,796 [    INFO] [153/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-1u1g552_icephys.nwb: OK
+2026-12-26 13:35:00,378 [    INFO] [154/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-7qakf1_icephys.nwb: OK
+2026-12-26 13:35:00,727 [    INFO] [155/359] sub-M3-1-male-2024-07-18/sub-M3-1-male-2024-07-18_ses-20240718_obj-nfqizq_icephys.nwb: OK
+2026-12-26 13:35:01,011 [    INFO] [156/359] sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-cbbfjt_icephys.nwb: OK
+2026-12-26 13:35:01,066 [    INFO] [157/359] sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-15eign7_icephys.nwb: OK
+2026-12-26 13:35:01,263 [    INFO] [158/359] sub-M4-2-male-2024-07-17/sub-M4-2-male-2024-07-17_ses-20240717_obj-2jf70d_icephys.nwb: OK
+2026-12-26 13:35:01,683 [    INFO] [159/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-uf8hz2_icephys.nwb: OK
+2026-12-26 13:35:02,071 [    INFO] [160/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1kztb0r_icephys.nwb: OK
+2026-12-26 13:35:02,272 [    INFO] [161/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1ooksgq_icephys.nwb: OK
+2026-12-26 13:35:02,546 [    INFO] [162/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1rpaeng_icephys.nwb: OK
+2026-12-26 13:35:02,917 [    INFO] [163/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-v65w0i_icephys.nwb: OK
+2026-12-26 13:35:03,270 [    INFO] [164/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1ngmnzz_icephys.nwb: OK
+2026-12-26 13:35:03,545 [    INFO] [165/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-1s0vr74_icephys.nwb: OK
+2026-12-26 13:35:03,644 [    INFO] [166/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-79jqri_icephys.nwb: OK
+2026-12-26 13:35:03,881 [    INFO] [167/359] sub-M2-male-2021-02-16/sub-M2-male-2021-02-16_ses-20210216_obj-k5783i_icephys.nwb: OK
+2026-12-26 13:35:04,776 [    INFO] [168/359] sub-Cohort16-M1-3/sub-Cohort16-M1-3_ses-20230324T153316_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:04,927 [    INFO] [169/359] sub-M2-2/sub-M2-2_ses-20221017T163052_image+ophys.nwb: 2 issues
+2026-12-26 13:35:05,072 [    INFO] [170/359] sub-M2-2/sub-M2-2_ses-20221101T145942_image+ophys.nwb: 2 issues
+2026-12-26 13:35:05,601 [    INFO] [171/359] sub-M2-2/sub-M2-2_ses-20221018T171236_image+ophys.nwb: 2 issues
+2026-12-26 13:35:05,764 [    INFO] [172/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-1y84wnt_icephys.nwb: OK
+2026-12-26 13:35:05,950 [    INFO] [173/359] sub-M2-2/sub-M2-2_ses-20221031T160908_image+ophys.nwb: 2 issues
+2026-12-26 13:35:05,981 [    INFO] [174/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-sk3x9d_icephys.nwb: OK
+2026-12-26 13:35:06,085 [    INFO] [175/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-nb0lo8_icephys.nwb: OK
+2026-12-26 13:35:07,173 [    INFO] [176/359] sub-M3-1-female-2024-09-03/sub-M3-1-female-2024-09-03_ses-20240903_obj-yuwp7z_icephys.nwb: OK
+2026-12-26 13:35:07,864 [    INFO] [177/359] sub-Cohort9-M4-1/sub-Cohort9-M4-1_ses-20220123T100123_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:08,093 [    INFO] [178/359] sub-Cohort16-M2-2/sub-Cohort16-M2-2_ses-20230323T115435_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:08,122 [    INFO] [179/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221227T155926_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:08,460 [    INFO] [180/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221221T142319_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:08,915 [    INFO] [181/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230126T145428_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:08,922 [    INFO] [182/359] sub-Cohort16-M2-3/sub-Cohort16-M2-3_ses-20230324T153322_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:09,068 [    INFO] [183/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230119T151326_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:10,016 [    INFO] [184/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221227T170608_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:10,520 [    INFO] [185/359] sub-2631-K8-3-female-2025-04-03/sub-2631-K8-3-female-2025-04-03_ses-20250403_icephys.nwb: OK
+2026-12-26 13:35:11,028 [    INFO] [186/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221221T153631_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:11,387 [    INFO] [187/359] sub-M2-1/sub-M2-1_ses-20221031T154410_image+ophys.nwb: 2 issues
+2026-12-26 13:35:11,594 [    INFO] [188/359] sub-M2-1/sub-M2-1_ses-20221101T143524_image+ophys.nwb: 2 issues
+2026-12-26 13:35:11,703 [    INFO] [189/359] sub-M2-1/sub-M2-1_ses-20221018T163223_image+ophys.nwb: 2 issues
+2026-12-26 13:35:11,704 [    INFO] [190/359] sub-M2-1/sub-M2-1_ses-20221017T160838_image+ophys.nwb: 2 issues
+2026-12-26 13:35:12,028 [    INFO] [191/359] sub-M3-3-male-2022-07-01/sub-M3-3-male-2022-07-01_ses-20220701_obj-xry405_icephys.nwb: OK
+2026-12-26 13:35:12,623 [    INFO] [192/359] sub-M3-3-male-2022-07-01/sub-M3-3-male-2022-07-01_ses-20220701_obj-gdsdh9_icephys.nwb: OK
+2026-12-26 13:35:13,194 [    INFO] [193/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-qe54nr_icephys.nwb: OK
+2026-12-26 13:35:13,339 [    INFO] [194/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-11ymxr3_icephys.nwb: OK
+2026-12-26 13:35:13,855 [    INFO] [195/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-btlgng_icephys.nwb: OK
+2026-12-26 13:35:14,270 [    INFO] [196/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-1nmddve_icephys.nwb: OK
+2026-12-26 13:35:14,441 [    INFO] [197/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-12u3v1d_icephys.nwb: OK
+2026-12-26 13:35:14,527 [    INFO] [198/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-ba9p89_icephys.nwb: OK
+2026-12-26 13:35:14,798 [    INFO] [199/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-p2l04t_icephys.nwb: OK
+2026-12-26 13:35:14,809 [    INFO] [200/359] sub-M4-2-male-2021-02-12/sub-M4-2-male-2021-02-12_ses-20210212_obj-1wy67th_icephys.nwb: OK
+2026-12-26 13:35:15,640 [    INFO] [201/359] sub-M2-1-female-2024-08-20/sub-M2-1-female-2024-08-20_ses-20240820_icephys.nwb: OK
+2026-12-26 13:35:16,002 [    INFO] [202/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-i4h7n_icephys.nwb: OK
+2026-12-26 13:35:16,151 [    INFO] [203/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1b6fx6p_icephys.nwb: OK
+2026-12-26 13:35:16,423 [    INFO] [204/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1wywocy_icephys.nwb: OK
+2026-12-26 13:35:16,796 [    INFO] [205/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-uc7k1h_icephys.nwb: OK
+2026-12-26 13:35:16,806 [    INFO] [206/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-jt44fz_icephys.nwb: OK
+2026-12-26 13:35:17,234 [    INFO] [207/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-jl2mcr_icephys.nwb: OK
+2026-12-26 13:35:17,520 [    INFO] [208/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-lisg9z_icephys.nwb: OK
+2026-12-26 13:35:17,919 [    INFO] [209/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-2i15og_icephys.nwb: OK
+2026-12-26 13:35:18,224 [    INFO] [210/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1t8gsh5_icephys.nwb: OK
+2026-12-26 13:35:18,249 [    INFO] [211/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-1wdr3le_icephys.nwb: OK
+2026-12-26 13:35:18,646 [    INFO] [212/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-temp1i_icephys.nwb: OK
+2026-12-26 13:35:18,980 [    INFO] [213/359] sub-M3-2-male-2022-07-01/sub-M3-2-male-2022-07-01_ses-20220701_obj-a05sdi_icephys.nwb: OK
+2026-12-26 13:35:19,549 [    INFO] [214/359] sub-M3-1-male-2024-07-19/sub-M3-1-male-2024-07-19_ses-20240719_obj-flyizt_icephys.nwb: OK
+2026-12-26 13:35:19,787 [    INFO] [215/359] sub-M3-1-male-2024-07-19/sub-M3-1-male-2024-07-19_ses-20240719_obj-sb853d_icephys.nwb: OK
+2026-12-26 13:35:19,906 [    INFO] [216/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-wv0cvv_icephys.nwb: OK
+2026-12-26 13:35:20,099 [    INFO] [217/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-139lceb_icephys.nwb: OK
+2026-12-26 13:35:20,288 [    INFO] [218/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-qj28gp_icephys.nwb: OK
+2026-12-26 13:35:20,606 [    INFO] [219/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-1uk63ew_icephys.nwb: OK
+2026-12-26 13:35:20,801 [    INFO] [220/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-18c5jcy_icephys.nwb: OK
+2026-12-26 13:35:21,290 [    INFO] [221/359] sub-M4-1-male-2021-02-11/sub-M4-1-male-2021-02-11_ses-20210211_obj-f5ldik_icephys.nwb: OK
+2026-12-26 13:35:21,755 [    INFO] [222/359] sub-2631-I8-3-female-2025-03-27/sub-2631-I8-3-female-2025-03-27_ses-20250327_icephys.nwb: OK
+2026-12-26 13:35:22,437 [    INFO] [223/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-kyd3vy_icephys.nwb: OK
+2026-12-26 13:35:22,849 [    INFO] [224/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221221T130732_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:22,897 [    INFO] [225/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-vvtg5h_icephys.nwb: OK
+2026-12-26 13:35:22,933 [    INFO] [226/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1w3y4fk_icephys.nwb: OK
+2026-12-26 13:35:22,966 [    INFO] [227/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221227T143037_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:23,016 [    INFO] [228/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20230216T144639_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:23,638 [    INFO] [229/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-cw74ko_icephys.nwb: OK
+2026-12-26 13:35:24,223 [    INFO] [230/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-vk8xca_icephys.nwb: OK
+2026-12-26 13:35:24,509 [    INFO] [231/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-q91zz7_icephys.nwb: OK
+2026-12-26 13:35:25,293 [    INFO] [232/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1xkqqez_icephys.nwb: OK
+2026-12-26 13:35:25,581 [    INFO] [233/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-hz3hto_icephys.nwb: OK
+2026-12-26 13:35:25,666 [    INFO] [234/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-f6en48_icephys.nwb: OK
+2026-12-26 13:35:25,770 [    INFO] [235/359] sub-M4-2-male-2022-07-15/sub-M4-2-male-2022-07-15_ses-20220715_obj-1fytvy7_icephys.nwb: OK
+2026-12-26 13:35:25,859 [    INFO] [236/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-2oy573_icephys.nwb: OK
+2026-12-26 13:35:26,041 [    INFO] [237/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-10csnky_icephys.nwb: OK
+2026-12-26 13:35:26,359 [    INFO] [238/359] sub-M1-2-male-2022-07-06/sub-M1-2-male-2022-07-06_ses-20220706_obj-d3jwsu_icephys.nwb: OK
+2026-12-26 13:35:27,123 [    INFO] [239/359] sub-M2-3/sub-M2-3_ses-20221101T152142_image+ophys.nwb: 2 issues
+2026-12-26 13:35:28,161 [    INFO] [240/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-hf9nov_icephys.nwb: OK
+2026-12-26 13:35:28,330 [    INFO] [241/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-11i5ulc_icephys.nwb: OK
+2026-12-26 13:35:28,347 [    INFO] [242/359] sub-M2-3/sub-M2-3_ses-20221018T173220_image+ophys.nwb: 2 issues
+2026-12-26 13:35:28,387 [    INFO] [243/359] sub-M2-3/sub-M2-3_ses-20221031T162657_image+ophys.nwb: 2 issues
+2026-12-26 13:35:28,465 [    INFO] [244/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-4iv8r0_icephys.nwb: OK
+2026-12-26 13:35:28,530 [    INFO] [245/359] sub-M2-3/sub-M2-3_ses-20221017T165153_image+ophys.nwb: 2 issues
+2026-12-26 13:35:28,605 [    INFO] [246/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-crat3i_icephys.nwb: OK
+2026-12-26 13:35:29,578 [    INFO] [247/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-170w155_icephys.nwb: OK
+2026-12-26 13:35:30,108 [    INFO] [248/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-gyxcqe_icephys.nwb: OK
+2026-12-26 13:35:30,460 [    INFO] [249/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-4nocfc_icephys.nwb: OK
+2026-12-26 13:35:30,861 [    INFO] [250/359] sub-M1-1-male-2022-07-04/sub-M1-1-male-2022-07-04_ses-20220704_obj-1nl0ksa_icephys.nwb: OK
+2026-12-26 13:35:31,415 [    INFO] [251/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230218T124133_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:31,417 [    INFO] [252/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221221T115115_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:31,685 [    INFO] [253/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230216T134752_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:31,687 [    INFO] [254/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221227T131038_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:31,987 [    INFO] [255/359] sub-Cohort9-M4-2/sub-Cohort9-M4-2_ses-20220123T111628_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:32,808 [    INFO] [256/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221221T142324_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:33,365 [    INFO] [257/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230130T135457_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:34,017 [    INFO] [258/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1aebv7z_icephys.nwb: OK
+2026-12-26 13:35:34,024 [    INFO] [259/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1xeql1q_icephys.nwb: OK
+2026-12-26 13:35:34,080 [    INFO] [260/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230126T144321_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:34,089 [    INFO] [261/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221227T155919_behavior+image+ophys.nwb: 2 issues
+2026-12-26 13:35:34,135 [    INFO] [262/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1t6te5b_icephys.nwb: OK
+2026-12-26 13:35:34,158 [    INFO] [263/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-g79nw4_icephys.nwb: OK
+2026-12-26 13:35:35,085 [    INFO] [264/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-1yxzwjl_icephys.nwb: OK
+2026-12-26 13:35:35,741 [    INFO] [265/359] sub-M1-3-male-2022-07-09/sub-M1-3-male-2022-07-09_ses-20220709_obj-12dcvol_icephys.nwb: OK
+2026-12-26 13:35:36,272 [    INFO] [266/359] sub-M2-2-female-2024-08-21/sub-M2-2-female-2024-08-21_ses-20240821_obj-1o0zf0j_icephys.nwb: OK
+2026-12-26 13:35:36,485 [    INFO] [267/359] sub-M2-2-female-2024-08-21/sub-M2-2-female-2024-08-21_ses-20240821_obj-1craycm_icephys.nwb: OK
+2026-12-26 13:35:36,705 [    INFO] [268/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-hv1eyw_icephys.nwb: OK
+2026-12-26 13:35:36,829 [    INFO] [269/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-1sjo4y5_icephys.nwb: OK
+2026-12-26 13:35:36,865 [    INFO] [270/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-drgikk_icephys.nwb: OK
+2026-12-26 13:35:37,048 [    INFO] [271/359] sub-Cohort10-M5-2/sub-Cohort10-M5-2_ses-20220828T145707_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:37,222 [    INFO] [272/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-1fr61jg_icephys.nwb: OK
+2026-12-26 13:35:38,008 [    INFO] [273/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-ejnk4e_icephys.nwb: OK
+2026-12-26 13:35:38,429 [    INFO] [274/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-edlgdc_icephys.nwb: OK
+2026-12-26 13:35:38,542 [    INFO] [275/359] sub-M2-2-male-2022-07-30/sub-M2-2-male-2022-07-30_ses-20220730_obj-19iwe0j_icephys.nwb: OK
+2026-12-26 13:35:38,587 [    INFO] [276/359] sub-Cohort16-M3-2/sub-Cohort16-M3-2_ses-20230323T115440_behavior+image+ophys/2ebd16fd-4a0c-496c-9bae-e3fbb05c8e4a_external_file_0.mp4: OK
+2026-12-26 13:35:38,706 [    INFO] [277/359] sub-Cohort9-M5-2/sub-Cohort9-M5-2_ses-20220123T150746_behavior+image+ophys/ab3cf573-4200-4a84-bfb3-9945d4233778_external_file_0.mp4: OK
+2026-12-26 13:35:39,119 [    INFO] [278/359] sub-Cohort16-M3-1/sub-Cohort16-M3-1_ses-20230324T130302_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:39,219 [    INFO] [279/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230218T112540_behavior+image+ophys/ce34fdd3-3387-4b13-8356-ef22e067e8ba_external_file_0.mp4: OK
+2026-12-26 13:35:39,440 [    INFO] [280/359] sub-M2-3-female-2024-08-21/sub-M2-3-female-2024-08-21_ses-20240821_obj-127u0uq_icephys.nwb: OK
+2026-12-26 13:35:39,510 [    INFO] [281/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20221221T103450_behavior+image+ophys/08e9faaa-7ac4-4b56-b77f-80773bad3184_external_file_0.mp4: OK
+2026-12-26 13:35:39,613 [    INFO] [282/359] sub-M2-3-female-2024-08-21/sub-M2-3-female-2024-08-21_ses-20240821_obj-xethm9_icephys.nwb: OK
+2026-12-26 13:35:39,715 [    INFO] [283/359] sub-Cohort13b-M1-1/sub-Cohort13b-M1-1_ses-20230216T124108_behavior+image+ophys/d1fc9b71-aa4d-479f-97b1-825e35404467_external_file_0.mp4: OK
+2026-12-26 13:35:39,773 [    INFO] [284/359] sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1ssb8kr_icephys.nwb: OK
+2026-12-26 13:35:39,936 [    INFO] [285/359] sub-Cohort10-M2-1/sub-Cohort10-M2-1_ses-20220828T101222_behavior+image+ophys.nwb: 1 issue
+2026-12-26 13:35:39,995 [    INFO] [286/359] sub-Cohort16-M3-3/sub-Cohort16-M3-3_ses-20230323T132902_behavior+image+ophys/d8336cc4-0bf8-4f4b-a253-c8c2c3de3552_external_file_0.mp4: OK
+2026-12-26 13:35:40,062 [    INFO] [287/359] sub-Cohort16-M2-4/sub-Cohort16-M2-4_ses-20230324T165949_behavior+image+ophys/f974baa8-2884-4b74-920d-3f00cd04944c_external_file_0.mp4: OK
+2026-12-26 13:35:40,074 [    INFO] [288/359] sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1bzl5ss_icephys.nwb: OK
+2026-12-26 13:35:40,137 [    INFO] [289/359] sub-M1-3/sub-M1-3_ses-20221101T141533_image+ophys/9ad286ea-b5f7-4901-81a3-fb5480c50719_external_file_0.mp4: OK
+2026-12-26 13:35:40,443 [    INFO] [290/359] sub-M4-3-male-2024-07-17/sub-M4-3-male-2024-07-17_ses-20240717_obj-1ag6ahq_icephys.nwb: OK
+2026-12-26 13:35:40,500 [    INFO] [291/359] sub-M1-3/sub-M1-3_ses-20221031T152334_image+ophys/b0eb8a42-1c88-4c1e-9915-e57538eff4a1_external_file_0.mp4: OK
+2026-12-26 13:35:40,569 [    INFO] [292/359] sub-M1-3/sub-M1-3_ses-20221018T175241_image+ophys/2a98629a-7c43-4aa0-addf-6a9f53edcc3b_external_file_0.mp4: OK
+2026-12-26 13:35:40,664 [    INFO] [293/359] sub-M1-3/sub-M1-3_ses-20221017T154816_image+ophys/d7301cb2-286a-4b41-bc8a-721c0f7a5b21_external_file_0.mp4: OK
+2026-12-26 13:35:40,729 [    INFO] [294/359] sub-Cohort10-M2-2/sub-Cohort10-M2-2_ses-20220828T114704_behavior+image+ophys/48221791-b013-44a0-aa0b-75f62e7a14da_external_file_0.mp4: OK
+2026-12-26 13:35:40,798 [    INFO] [295/359] sub-Cohort9-M5-1/sub-Cohort9-M5-1_ses-20220123T135022_behavior+image+ophys/633c2b5c-8f31-466b-ac41-bdec43050faf_external_file_0.mp4: OK
+2026-12-26 13:35:40,861 [    INFO] [296/359] sub-Cohort16-M3-4/sub-Cohort16-M3-4_ses-20230323T150219_behavior+image+ophys/a26afe7d-6f98-4ec8-9d2c-2cf7226e7d3f_external_file_0.mp4: OK
+2026-12-26 13:35:40,923 [    INFO] [297/359] sub-Cohort16-M1-4/sub-Cohort16-M1-4_ses-20230324T165942_behavior+image+ophys/a64bc76d-b228-4e78-afbe-1697a69afb91_external_file_0.mp4: OK
+2026-12-26 13:35:40,987 [    INFO] [298/359] sub-Cohort9-M5-3/sub-Cohort9-M5-3_ses-20220123T163320_behavior+image+ophys/42d20a6a-df59-40fb-b919-91a3621183ae_external_file_0.mp4: OK
+2026-12-26 13:35:41,055 [    INFO] [299/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221227T120154_behavior+image+ophys/6b035cd3-2f1f-4886-87b8-c8f6e682f4cc_external_file_0.mp4: OK
+2026-12-26 13:35:41,119 [    INFO] [300/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230218T103905_behavior+image+ophys/ec60aa50-02f4-4ad2-94f1-1a590fadba8a_external_file_0.mp4: OK
+2026-12-26 13:35:41,183 [    INFO] [301/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20221221T103459_behavior+image+ophys/a2c18e5e-dcfc-437e-ac32-005fc5064bea_external_file_0.mp4: OK
+2026-12-26 13:35:41,246 [    INFO] [302/359] sub-Cohort13b-M2-1/sub-Cohort13b-M2-1_ses-20230216T121116_behavior+image+ophys/32cb2fd7-af0c-4307-8184-d039d96b37ce_external_file_0.mp4: OK
+2026-12-26 13:35:41,308 [    INFO] [303/359] sub-M1-2/sub-M1-2_ses-20221018T161117_image+ophys/d8c352df-1cf5-44b4-b6db-76cb9247e4cc_external_file_0.mp4: OK
+2026-12-26 13:35:41,369 [    INFO] [304/359] sub-M1-2/sub-M1-2_ses-20221017T152528_image+ophys/59f8b3ff-9829-429d-9b13-4ef9dd0446f4_external_file_0.mp4: OK
+2026-12-26 13:35:41,433 [    INFO] [305/359] sub-M1-2/sub-M1-2_ses-20221031T135545_image+ophys/001b9a1a-c7b7-4b0e-a11c-6ea29eb8e3cf_external_file_0.mp4: OK
+2026-12-26 13:35:41,496 [    INFO] [306/359] sub-M1-2/sub-M1-2_ses-20221101T135545_image+ophys/3d920e17-12c2-4896-aa65-4f13dc638672_external_file_0.mp4: OK
+2026-12-26 13:35:41,557 [    INFO] [307/359] sub-Cohort9-M4-3/sub-Cohort9-M4-3_ses-20220123T124108_behavior+image+ophys/ef90c490-a28c-41dc-9a2c-9c4ec0a4de62_external_file_0.mp4: OK
+2026-12-26 13:35:41,620 [    INFO] [308/359] sub-Cohort16-M2-1/sub-Cohort16-M2-1_ses-20230323T100316_behavior+image+ophys/8cf09511-3b23-492e-9946-451c1d4c4279_external_file_0.mp4: OK
+2026-12-26 13:35:41,686 [    INFO] [309/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230218T135642_behavior+image+ophys/7073845e-b692-4d61-9aaf-8a347079e8ea_external_file_0.mp4: OK
+2026-12-26 13:35:41,748 [    INFO] [310/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221227T143457_behavior+image+ophys/4f3fec8a-8dc7-420a-a11b-dd5bac9c9ad7_external_file_0.mp4: OK
+2026-12-26 13:35:41,811 [    INFO] [311/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20221221T130724_behavior+image+ophys/309fcac2-9e32-45d6-a9a4-8fbddd8d1142_external_file_0.mp4: OK
+2026-12-26 13:35:41,875 [    INFO] [312/359] sub-Cohort13b-M1-3/sub-Cohort13b-M1-3_ses-20230216T145823_behavior+image+ophys/ce333942-91e8-4db7-89be-024e4b0cc96f_external_file_0.mp4: OK
+2026-12-26 13:35:41,937 [    INFO] [313/359] sub-Cohort16-M1-2/sub-Cohort16-M1-2_ses-20230323T115428_behavior+image+ophys/bce29ce6-fd3b-48e5-8fa8-72e1c4889c9c_external_file_0.mp4: OK
+2026-12-26 13:35:42,000 [    INFO] [314/359] sub-M1-1/sub-M1-1_ses-20221017T145811_image+ophys/722bc20b-240c-49e2-9d52-43a2423d08d7_external_file_0.mp4: OK
+2026-12-26 13:35:42,061 [    INFO] [315/359] sub-M1-1/sub-M1-1_ses-20221031T143519_image+ophys/2380bf44-4163-4434-b14a-89b9f0cbd55c_external_file_0.mp4: OK
+2026-12-26 13:35:42,125 [    INFO] [316/359] sub-M1-1/sub-M1-1_ses-20221101T133149_image+ophys/8d2d1493-08b1-49a4-b2e4-9f0835ce09c6_external_file_0.mp4: OK
+2026-12-26 13:35:42,189 [    INFO] [317/359] sub-M1-1/sub-M1-1_ses-20221018T154838_image+ophys/e4294eec-d0d5-4a28-81bc-135578d96e1e_external_file_0.mp4: OK
+2026-12-26 13:35:42,253 [    INFO] [318/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221227T131007_behavior+image+ophys/0b2cfb8a-8379-41e0-830f-ec120a779a49_external_file_0.mp4: OK
+2026-12-26 13:35:42,317 [    INFO] [319/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230218T122550_behavior+image+ophys/30c68b1c-c936-48e4-abe0-d6b85516c60a_external_file_0.mp4: OK
+2026-12-26 13:35:42,382 [    INFO] [320/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20221221T115128_behavior+image+ophys/8e6822d1-9027-4a55-83dc-bde6aaad1e83_external_file_0.mp4: OK
+2026-12-26 13:35:42,447 [    INFO] [321/359] sub-Cohort13b-M2-2/sub-Cohort13b-M2-2_ses-20230216T133524_behavior+image+ophys/7bcf61b6-879a-4b5b-925b-74f7a23efe14_external_file_0.mp4: OK
+2026-12-26 13:35:42,512 [    INFO] [322/359] sub-Cohort10-M5-1/sub-Cohort10-M5-1_ses-20220828T130518_behavior+image+ophys/d23bb198-a80e-4c39-872b-f1cc8fd94bc8_external_file_0.mp4: OK
+2026-12-26 13:35:42,578 [    INFO] [323/359] sub-Cohort16-M1-3/sub-Cohort16-M1-3_ses-20230324T153316_behavior+image+ophys/ec0cdab6-77de-4715-a14e-3a248ce9355e_external_file_0.mp4: OK
+2026-12-26 13:35:42,646 [    INFO] [324/359] sub-M2-2/sub-M2-2_ses-20221031T160908_image+ophys/1cecab55-9b96-4de2-9d43-f7f393a1e508_external_file_0.mp4: OK
+2026-12-26 13:35:42,709 [    INFO] [325/359] sub-M2-2/sub-M2-2_ses-20221101T145942_image+ophys/91040684-6486-44ae-9d73-0919994363e6_external_file_0.mp4: OK
+2026-12-26 13:35:42,779 [    INFO] [326/359] sub-M2-2/sub-M2-2_ses-20221017T163052_image+ophys/0a0624ac-1353-465f-b8d0-a61ef0314b17_external_file_0.mp4: OK
+2026-12-26 13:35:42,845 [    INFO] [327/359] sub-M2-2/sub-M2-2_ses-20221018T171236_image+ophys/2add180d-9c59-4d5d-b38f-c1c9c082a855_external_file_0.mp4: OK
+2026-12-26 13:35:42,909 [    INFO] [328/359] sub-Cohort16-M2-2/sub-Cohort16-M2-2_ses-20230323T115435_behavior+image+ophys/1316319c-bf01-4cc9-9351-1941af133162_external_file_0.mp4: OK
+2026-12-26 13:35:42,974 [    INFO] [329/359] sub-Cohort9-M4-1/sub-Cohort9-M4-1_ses-20220123T100123_behavior+image+ophys/23866b5b-46a6-424a-9b70-72bf7606ab96_external_file_0.mp4: OK
+2026-12-26 13:35:43,037 [    INFO] [330/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221221T142319_behavior+image+ophys/91c34497-ac8d-4303-bf5a-18dac2d148e0_external_file_0.mp4: OK
+2026-12-26 13:35:43,101 [    INFO] [331/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230126T145428_behavior+image+ophys/66b589ba-0498-461d-b58c-329682a503c1_external_file_0.mp4: OK
+2026-12-26 13:35:43,172 [    INFO] [332/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20230119T151326_behavior+image+ophys/6d4d6f64-4c74-41ff-87c0-0d4017ea1ad0_external_file_0.mp4: OK
+2026-12-26 13:35:43,235 [    INFO] [333/359] sub-Cohort13b-M3-1/sub-Cohort13b-M3-1_ses-20221227T155926_behavior+image+ophys/0dcf8a86-0abe-463c-bbb7-f45877507eab_external_file_0.mp4: OK
+2026-12-26 13:35:43,300 [    INFO] [334/359] sub-Cohort16-M2-3/sub-Cohort16-M2-3_ses-20230324T153322_behavior+image+ophys/36ddb2bd-db9a-4b8a-a7ee-036f3a1782bc_external_file_0.mp4: OK
+2026-12-26 13:35:43,366 [    INFO] [335/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221227T170608_behavior+image+ophys/f1a5f883-dde3-48de-8d5a-193e2583b04b_external_file_0.mp4: OK
+2026-12-26 13:35:43,436 [    INFO] [336/359] sub-Cohort13b-M3-3/sub-Cohort13b-M3-3_ses-20221221T153631_behavior+image+ophys/6335000d-4449-42ce-b6af-b6f6281dd3ff_external_file_0.mp4: OK
+2026-12-26 13:35:43,501 [    INFO] [337/359] sub-M2-1/sub-M2-1_ses-20221101T143524_image+ophys/aa624575-1303-4752-8006-85c1f16c4153_external_file_0.mp4: OK
+2026-12-26 13:35:43,565 [    INFO] [338/359] sub-M2-1/sub-M2-1_ses-20221017T160838_image+ophys/94137f1d-1f7b-4ab6-b330-b27f59bbd1cb_external_file_0.mp4: OK
+2026-12-26 13:35:43,630 [    INFO] [339/359] sub-M2-1/sub-M2-1_ses-20221018T163223_image+ophys/d9d70871-9516-40d1-90cb-43b6f252d0ed_external_file_0.mp4: OK
+2026-12-26 13:35:43,694 [    INFO] [340/359] sub-M2-1/sub-M2-1_ses-20221031T154410_image+ophys/5c9221f1-2476-4bd0-bae9-0a85111321d1_external_file_0.mp4: OK
+2026-12-26 13:35:43,762 [    INFO] [341/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20230216T144639_behavior+image+ophys/93f98927-af26-491f-9f9d-87275f6dfd11_external_file_0.mp4: OK
+2026-12-26 13:35:43,826 [    INFO] [342/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221221T130732_behavior+image+ophys/47ed27c3-c88a-456a-8df3-ad627fb50e2d_external_file_0.mp4: OK
+2026-12-26 13:35:43,889 [    INFO] [343/359] sub-Cohort13b-M2-3/sub-Cohort13b-M2-3_ses-20221227T143037_behavior+image+ophys/6cf9268b-6d61-4360-9f90-83c9ed371a23_external_file_0.mp4: OK
+2026-12-26 13:35:43,955 [    INFO] [344/359] sub-M2-3/sub-M2-3_ses-20221101T152142_image+ophys/14b1d994-8820-4b29-b34a-9972a0280bab_external_file_0.mp4: OK
+2026-12-26 13:35:44,019 [    INFO] [345/359] sub-M2-3/sub-M2-3_ses-20221017T165153_image+ophys/fec62c14-925a-404e-82bb-a170ecf93ce9_external_file_0.mp4: OK
+2026-12-26 13:35:44,083 [    INFO] [346/359] sub-M2-3/sub-M2-3_ses-20221018T173220_image+ophys/3835d1d0-de35-40a1-a41b-bb4713509f6d_external_file_0.mp4: OK
+2026-12-26 13:35:44,148 [    INFO] [347/359] sub-M2-3/sub-M2-3_ses-20221031T162657_image+ophys/ad14800c-2aba-45a9-b566-16d50a1d00be_external_file_0.mp4: OK
+2026-12-26 13:35:44,212 [    INFO] [348/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221227T131038_behavior+image+ophys/477a55b0-6610-45d9-ab09-373908490de0_external_file_0.mp4: OK
+2026-12-26 13:35:44,277 [    INFO] [349/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20221221T115115_behavior+image+ophys/cada246c-faf7-460d-bd17-a9fdd84750a7_external_file_0.mp4: OK
+2026-12-26 13:35:44,342 [    INFO] [350/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230216T134752_behavior+image+ophys/1dc2d6e8-e728-475f-85bf-f1c56794f7aa_external_file_0.mp4: OK
+2026-12-26 13:35:44,405 [    INFO] [351/359] sub-Cohort13b-M1-2/sub-Cohort13b-M1-2_ses-20230218T124133_behavior+image+ophys/9e453ca5-c33f-4f37-95f2-ef1f45c3d07a_external_file_0.mp4: OK
+2026-12-26 13:35:44,468 [    INFO] [352/359] sub-Cohort9-M4-2/sub-Cohort9-M4-2_ses-20220123T111628_behavior+image+ophys/0084a64c-dc0a-4883-b458-d0d53a3afbb0_external_file_0.mp4: OK
+2026-12-26 13:35:44,532 [    INFO] [353/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230126T144321_behavior+image+ophys/461c9001-7a79-4418-8450-1e7796d4efd0_external_file_0.mp4: OK
+2026-12-26 13:35:44,595 [    INFO] [354/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221227T155919_behavior+image+ophys/3e5fbb81-6ad6-4ab3-a50c-c70f103dced0_external_file_0.mp4: OK
+2026-12-26 13:35:44,660 [    INFO] [355/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20221221T142324_behavior+image+ophys/61416b2f-63c6-45e2-a05e-2ff776529273_external_file_0.mp4: OK
+2026-12-26 13:35:44,725 [    INFO] [356/359] sub-Cohort13b-M3-2/sub-Cohort13b-M3-2_ses-20230130T135457_behavior+image+ophys/26c32daa-6895-4ddc-a14c-04aa3816c0ca_external_file_0.mp4: OK
+2026-12-26 13:35:44,790 [    INFO] [357/359] sub-Cohort10-M5-2/sub-Cohort10-M5-2_ses-20220828T145707_behavior+image+ophys/2af5d865-c6f0-4dfb-8113-8befbd73bffe_external_file_0.mp4: OK
+2026-12-26 13:35:44,855 [    INFO] [358/359] sub-Cohort16-M3-1/sub-Cohort16-M3-1_ses-20230324T130302_behavior+image+ophys/eee7c8cd-bfe0-49a5-85a9-88776965648b_external_file_0.mp4: OK
+2026-12-26 13:35:44,921 [    INFO] [359/359] sub-Cohort10-M2-1/sub-Cohort10-M2-1_ses-20220828T101222_behavior+image+ophys/9345a8c3-6eec-4b1d-9f9c-a7d7c95e7234_external_file_0.mp4: OK
+2026-12-26 13:35:46,661 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 492
+By severity:
+  ERROR: 77
+  WARNING: 56
+  INFO: 359
+By validator:
+  dandi: 359
+  nwbinspector: 133
+By standard:
+  DANDI-LAYOUT: 359
+  N/A: 133
+2026-12-26 13:35:46,662 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.34.01Z-3760.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-26 13:35:47,464 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.35.47Z-68657.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001454/001454/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001454/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-26T13:35:52+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001454 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001454 --output ./derivatives bash './code/run.sh' '.' '001454' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001454/draft/dandiset.yaml?versionId=9eEFRpuciOE0x2.ycZj06fdsPtkxbDL9'
+Log files location: ./logs/duct_
+Wall Clock Time: 116.542 sec
+Memory Peak Usage (RSS): 2.4 GB
+Memory Average Usage (RSS): 1.9 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 535.0 GB
+Memory Peak Percentage: 13.20%
+Memory Average Percentage: 10.62%
+CPU Peak Usage: 501.50%
+Average CPU Usage: 190.70%
+
